@@ -1,0 +1,259 @@
+{
+  "updated_at": "2026-12-12T13:53:24.744664+00:00",
+  "collector_errors": [
+    {
+      "company": "Fairwater",
+      "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
+      "ats": "Workday",
+      "url": "https://fairwater.wd503.myworkdayjobs.com/Fairwater",
+      "error": "429 Client Error: Too Many Requests for url: https://fairwater.wd503.myworkdayjobs.com/wday/cxs/fairwater/Fairwater/jobs"
+    },
+    {
+      "company": "Oregon State University",
+      "portal_key": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site",
+      "ats": "Workday",
+      "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site",
+      "error": "429 Client Error: Too Many Requests for url: https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/oregonstate/OSU_Careers_Site/jobs"
+    },
+    {
+      "company": "Seafarers International Union (SIU)",
+      "portal_key": "seafarers.org",
+      "ats": "Static",
+      "url": "https://www.seafarers.org/training-and-careers/jobs/overview/?__cf_chl_rt_tk=ClZaZIFRfUNS-GdhgK6G2dRmBZAoVvbSwnTn-ZjHllmmdY0CDu4YHm4wsYtosdpKO02ftJv37FRamXKVJ7lK4ZFlQCzPBZDZJN0JYHVHd6EZlmyy8QlNv3xv9MsMuE9gO5IIMdqKKw7gs_I0yYUWrhBnFBYyX57ZpaAE",
+      "error": "403 Client Error: Forbidden for url: https://www.seafarers.org/training-and-careers/jobs/overview/?__cf_chl_rt_tk=ClZaZIFRfUNS-GdhgK6G2dRmBZAoVvbSwnTn-ZjHllmmdY0CDu4YHm4wsYtosdpKO02ftJv37FRamXKVJ7lK4Z"
+    },
+    {
+      "company": "APM Terminals",
+      "portal_key": "apmterminals.com",
+      "ats": "Static",
+      "url": "https://www.apmterminals.com/",
+      "error": "HTTPSConnectionPool(host='www.apmterminals.com', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "company": "Canal Barge Company",
+      "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
+      "ats": "Workday",
+      "url": "https://canalbarge.wd5.myworkdayjobs.com/CBC",
+      "error": "429 Client Error: Too Many Requests for url: https://canalbarge.wd5.myworkdayjobs.com/wday/cxs/canalbarge/CBC/jobs"
+    },
+    {
+      "company": "Charleston Harbor Tours",
+      "portal_key": "charlestonharbortours.com",
+      "ats": "Static",
+      "url": "https://www.charlestonharbortours.com/",
+      "error": "520 Server Error: <none> for url: https://www.charlestonharbortours.com/"
+    },
+    {
+      "company": "Classic Harbor Line",
+      "portal_key": "classicharborline.com",
+      "ats": "Static",
+      "url": "https://www.classicharborline.com/",
+      "error": "520 Server Error: <none> for url: https://www.classicharborline.com/"
+    },
+    {
+      "company": "Consolidated Grain & Barge (CGB)",
+      "portal_key": "cgb.wd5.myworkdayjobs.com/en-us/cgb_careers/introduceyourself",
+      "ats": "Workday",
+      "url": "https://cgb.wd5.myworkdayjobs.com/en-US/CGB_Careers/introduceYourself",
+      "error": "429 Client Error: Too Many Requests for url: https://cgb.wd5.myworkdayjobs.com/wday/cxs/cgb/introduceYourself/jobs"
+    },
+    {
+      "company": "Detroit/Wayne County Port Authority",
+      "portal_key": "portdetroit.com",
+      "ats": "Static",
+      "url": "https://portdetroit.com/?page_id=61",
+      "error": "404 Client Error: Not Found for url: https://portdetroit.com/?page_id=61"
+    },
+    {
+      "company": "Diamond Jack's River Tours",
+      "portal_key": "diamondjack.com",
+      "ats": "Static",
+      "url": "https://diamondjack.com/jobs.php",
+      "error": "502 Server Error: Bad Gateway for url: https://diamondjack.com/jobs.php"
+    },
+    {
+      "company": "Durocher Marine (Kokosing)",
+      "portal_key": "kokosing.wd5.myworkdayjobs.com/kokosing_external_career_site",
+      "ats": "Workday",
+      "url": "https://kokosing.wd5.myworkdayjobs.com/Kokosing_External_Career_Site",
+      "error": "429 Client Error: Too Many Requests for url: https://kokosing.wd5.myworkdayjobs.com/wday/cxs/kokosing/Kokosing_External_Career_Site/jobs"
+    },
+    {
+      "company": "Ergon Marine & Industrial Supply",
+      "portal_key": "ergonmarine.com",
+      "ats": "Static",
+      "url": "https://www.ergonmarine.com/",
+      "error": "HTTPSConnectionPool(host='www.ergonmarine.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:"
+    },
+    {
+      "company": "Fugro (US Operations)",
+      "portal_key": "fugro.wd3.myworkdayjobs.com/en-us/careers/login",
+      "ats": "Workday",
+      "url": "https://fugro.wd3.myworkdayjobs.com/en-US/Careers/login?redirect=%2Fen-US%2FCareers%2FjobAlerts",
+      "error": "429 Client Error: Too Many Requests for url: https://fugro.wd3.myworkdayjobs.com/wday/cxs/fugro/login/jobs"
+    },
+    {
+      "company": "Gibbs & Cox (Leidos)",
+      "portal_key": "careers.leidos.com",
+      "ats": "Static",
+      "url": "https://careers.leidos.com/",
+      "error": "403 Client Error: Forbidden for url: https://careers.leidos.com/"
+    },
+    {
+      "company": "Glacier Fish Company",
+      "portal_key": "glacierfishcareers.multiscreensite.com",
+      "ats": "Static",
+      "url": "https://glacierfishcareers.multiscreensite.com/",
+      "error": "403 Client Error: Forbidden for url: https://glacierfishcareers.multiscreensite.com/"
+    },
+    {
+      "company": "Global Diving & Salvage",
+      "portal_key": "gdiving.com",
+      "ats": "Static",
+      "url": "https://www.gdiving.com/about/employment/",
+      "error": "520 Server Error: <none> for url: https://www.gdiving.com/about/employment/"
+    },
+    {
+      "company": "Inlandboatmen's Union of the Pacific (IBU)",
+      "portal_key": "ibu.org",
+      "ats": "Static",
+      "url": "https://ibu.org/maritime-jobs/",
+      "error": "HTTPSConnectionPool(host='ibu.org', port=443): Max retries exceeded with url: /maritime-jobs/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify faile"
+    },
+    {
+      "company": "Los Angeles Maritime Institute (LAMI)",
+      "portal_key": "lamitopsail.org",
+      "ats": "Static",
+      "url": "https://lamitopsail.org/career/",
+      "error": "502 Server Error: Bad Gateway for url: https://lamitopsail.org/career/"
+    },
+    {
+      "company": "Louisiana International Marine (LIM)",
+      "portal_key": "louisianainternational.com",
+      "ats": "Static",
+      "url": "https://www.louisianainternational.com/?page_id=76",
+      "error": "404 Client Error: Not Found for url: https://www.louisianainternational.com/?page_id=76"
+    },
+    {
+      "company": "Mercy Ships",
+      "portal_key": "mercyships.org",
+      "ats": "Static",
+      "url": "https://www.mercyships.org/get-involved/volunteer/",
+      "error": "520 Server Error: <none> for url: https://www.mercyships.org/get-involved/volunteer/"
+    },
+    {
+      "company": "Military Sealift Command (MSC)",
+      "portal_key": "msc.usff.navy.mil",
+      "ats": "Static",
+      "url": "https://www.msc.usff.navy.mil/Organization/Employment/",
+      "error": "403 Client Error: Forbidden for url: https://www.msc.usff.navy.mil/Organization/Employment/"
+    },
+    {
+      "company": "Next Generation Logistics, LLC",
+      "portal_key": "bamboohr.com",
+      "ats": "BambooHR",
+      "url": "http://www.bamboohr.com/",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "company": "Noble Corporation",
+      "portal_key": "noblecorp.wd1.myworkdayjobs.com/noblecorp/jobs",
+      "ats": "Workday",
+      "url": "https://noblecorp.wd1.myworkdayjobs.com/noblecorp/jobs",
+      "error": "429 Client Error: Too Many Requests for url: https://noblecorp.wd1.myworkdayjobs.com/wday/cxs/noblecorp/jobs/jobs"
+    },
+    {
+      "company": "Peeples Industries",
+      "portal_key": "peeplesind.com",
+      "ats": "Static",
+      "url": "https://www.peeplesind.com/careers/",
+      "error": "403 Client Error: Forbidden for url: https://www.peeplesind.com/careers/"
+    },
+    {
+      "company": "Phoenix Processor Limited Partnership",
+      "portal_key": "apply.workable.com/j/615e4cc572",
+      "ats": "Workable",
+      "url": "https://apply.workable.com/j/615E4CC572",
+      "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j"
+    },
+    {
+      "company": "Polar Tankers (ConocoPhillips)",
+      "portal_key": "conocophillips.wd1.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "url": "https://conocophillips.wd1.myworkdayjobs.com/External/",
+      "error": "429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
+    },
+    {
+      "company": "Port of Houston Authority",
+      "portal_key": "porthouston.wd5.myworkdayjobs.com/external_careers",
+      "ats": "Workday",
+      "url": "https://porthouston.wd5.myworkdayjobs.com/External_Careers",
+      "error": "429 Client Error: Too Many Requests for url: https://porthouston.wd5.myworkdayjobs.com/wday/cxs/porthouston/External_Careers/jobs"
+    },
+    {
+      "company": "Port of Long Beach (POLB)",
+      "portal_key": "polb.com",
+      "ats": "Static",
+      "url": "https://www.polb.com/jobs/",
+      "error": "403 Client Error: Forbidden for url: https://www.polb.com/jobs/"
+    },
+    {
+      "company": "Port of Oakland",
+      "portal_key": "allianceground.wd1.myworkdayjobs.com/en-us/agi_careers",
+      "ats": "Workday",
+      "url": "https://allianceground.wd1.myworkdayjobs.com/en-US/AGI_Careers/?locations=952e72fd3c1110021df4c1cfd6cb0000",
+      "error": "429 Client Error: Too Many Requests for url: https://allianceground.wd1.myworkdayjobs.com/wday/cxs/allianceground//jobs"
+    },
+    {
+      "company": "River Salvage Company",
+      "portal_key": "riversalvage.com",
+      "ats": "Static",
+      "url": "https://www.riversalvage.com/",
+      "error": "403 Client Error: Forbidden for url: https://www.riversalvage.com/"
+    },
+    {
+      "company": "Salmon Bay Barge Line",
+      "portal_key": "sbaybarge.com",
+      "ats": "Static",
+      "url": "http://www.sbaybarge.com/",
+      "error": "403 Client Error: Forbidden for url: http://www.sbaybarge.com/"
+    },
+    {
+      "company": "Transocean",
+      "portal_key": "deepwater.wd1.myworkdayjobs.com/globalexternalcareersite",
+      "ats": "Workday",
+      "url": "https://deepwater.wd1.myworkdayjobs.com/GlobalExternalCareerSite?CF_LRV_Job_Category_from_Job_Req_Extended=63829baa400910d8060bd3c6a57737b3",
+      "error": "429 Client Error: Too Many Requests for url: https://deepwater.wd1.myworkdayjobs.com/wday/cxs/deepwater/GlobalExternalCareerSite/jobs"
+    },
+    {
+      "company": "Uncle Sam Boat Tours",
+      "portal_key": "docs.google.com",
+      "ats": "Static",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form",
+      "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
+    },
+    {
+      "company": "Wendella Tours & Cruises",
+      "portal_key": "wendellaboats.com",
+      "ats": "Static",
+      "url": "https://wendellaboats.com/pages/careers#openpositions",
+      "error": "403 Client Error: Forbidden for url: https://wendellaboats.com/pages/careers#openpositions"
+    },
+    {
+      "company": "Crowley",
+      "portal_key": "crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl",
+      "ats": "Taleo",
+      "url": "https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331",
+      "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331\nCall log:\n  - navigating to \"https://crowley.taleo.ne"
+    },
+    {
+      "company": "Young Brothers (Saltchuk)",
+      "portal_key": "recruiting.adp.com/srccar/public/isilogin.guid",
+      "ats": "ADP",
+      "url": "https://recruiting.adp.com/srccar/public/isilogin.guid?GUID=&METHOD=GET&REALMOID=06-5f6b178c-b011-1022-a4bf-8500b9840000&SMAGENTNAME=-SM-BHacJqh%2BH3Frwvh7PHr4Kl3l8lokKvPKkIxR0Dcc%2FqKGo6Czfp5LI0TksG1mrkeK&SMAUTHREASON=0&TYPE=33554433&__tx_annotation=false&c=2148913&d=InternalCareerSite#",
+      "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
+    }
+  ],
+  "total_active_jobs": 2385,
+  "new_jobs_tagged": 2385
+}
