@@ -15,6 +15,7 @@ EMPLOYERS_FILE = DATA_DIR / "employers.json"
 EXCEPTIONS_FILE = DATA_DIR / "exceptions.json"
 STATE_FILE = DATA_DIR / "sync_state.json"
 
+
 def load_employers_from_csv(csv_url: str) -> list[dict]:
     resp = requests.get(csv_url, timeout=30)
     resp.raise_for_status()
@@ -26,8 +27,22 @@ def load_employers_from_csv(csv_url: str) -> list[dict]:
             employers.append(cleaned)
     return employers
 
+
 def job_uid(job: dict) -> str:
     return f"{job.get('portal_key') or job.get('company')}::{job.get('req_id')}"
+
+
+def needs_tagging(job: dict) -> bool:
+    tags = job.get("tags")
+    if not isinstance(tags, dict) or not tags:
+        return True
+    if "is_relevant_maritime" not in tags or not tags.get("department"):
+        return True
+    summary = str(tags.get("summary") or "")
+    if "(tag error:" in summary:
+        return True
+    return False
+
 
 def main():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -59,6 +74,8 @@ def main():
     collected_jobs, updated_hashes, errors = collect_all_jobs(enabled_employers, page_hashes)
     seen_uids_today = set()
     brand_new_jobs = []
+    retag_jobs = []
+    retag_uids = set()
 
     for job in collected_jobs:
         uid = job_uid(job)
@@ -73,6 +90,9 @@ def main():
             prev["missing_streak"] = 0
             prev["title"] = job["title"] or prev.get("title", "")
             prev["apply_url"] = job["apply_url"] or prev.get("apply_url", "")
+            if needs_tagging(prev) and uid not in retag_uids:
+                retag_uids.add(uid)
+                retag_jobs.append(prev)
         else:
             job_record = {
                 "uid": uid,
@@ -91,6 +111,12 @@ def main():
             existing_by_uid[uid] = job_record
             brand_new_jobs.append(job_record)
 
+    # Also catch active/seen jobs in existing_by_uid that still have missing or error tags
+    for uid, rec in existing_by_uid.items():
+        if rec.get("status") == "active" and needs_tagging(rec) and uid not in retag_uids:
+            retag_uids.add(uid)
+            retag_jobs.append(rec)
+
     # Mark jobs not seen today; archive after 2 consecutive days missing
     for uid, rec in existing_by_uid.items():
         if uid not in seen_uids_today and rec.get("status") == "active":
@@ -99,8 +125,9 @@ def main():
             if streak >= 2:
                 rec["status"] = "closed"
 
-    if brand_new_jobs:
-        tag_new_jobs(brand_new_jobs)
+    jobs_to_tag = brand_new_jobs + retag_jobs
+    if jobs_to_tag:
+        tag_new_jobs(jobs_to_tag)
 
     active_jobs = [
         j for j in existing_by_uid.values()
@@ -116,9 +143,14 @@ def main():
         "collector_errors": errors,
         "total_active_jobs": len(active_jobs),
         "new_jobs_tagged": len(brand_new_jobs),
+        "retagged_jobs": len(retag_jobs),
     }, indent=2), encoding="utf-8")
 
-    print(f"Sync complete: {len(active_jobs)} active jobs, {len(brand_new_jobs)} new tagged, {len(errors)} errors.")
+    print(
+        f"Sync complete: {len(active_jobs)} active jobs, "
+        f"{len(brand_new_jobs)} new tagged, {len(retag_jobs)} re-tagged, {len(errors)} errors."
+    )
+
 
 if __name__ == "__main__":
     main()
