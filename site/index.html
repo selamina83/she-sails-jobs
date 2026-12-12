@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>She Sails — Maritime Jobs & Employer Directory</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --ink: #1e2328;
+      --muted: #5c6570;
+      --line: #e2ddd3;
+      --accent: #1f4e5f;
+      --accent-soft: #e8f1f4;
+      --badge-entry: #1f6f4a;
+      --badge-entry-bg: #e7f5ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      padding: 20px 24px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.92rem; margin: 0; }
+    main { padding: 24px; }
+    .tabs { display: flex; gap: 8px; margin-bottom: 18px; }
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    input, select {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .company { font-size: 0.82rem; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: 0.04em; }
+    .title { margin: 0; font-size: 1.03rem; font-weight: 600; }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+    .tag {
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 500;
+    }
+    .tag.entry {
+      background: var(--badge-entry-bg);
+      color: var(--badge-entry);
+    }
+    .summary { margin: 2px 0 4px; font-size: 0.88rem; color: var(--ink); }
+    .apply {
+      margin-top: auto;
+      display: inline-block;
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    .empty {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>She Sails Maritime Jobs &amp; Employer Directory</h1>
+      <p class="sub" id="sync-status">Loading live listings...</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="tabs">
+      <button class="tab-btn active" id="tab-jobs" onclick="switchTab('jobs')">Open Roles</button>
+      <button class="tab-btn" id="tab-employers" onclick="switchTab('employers')">Employer Directory</button>
+    </div>
+
+    <div id="jobs-view">
+      <div class="controls">
+        <input id="q" type="search" placeholder="Search title, company, or credential..." oninput="renderJobs()" />
+        <select id="dept" onchange="renderJobs()">
+          <option value="">All Departments</option>
+          <option value="Deck">Deck</option>
+          <option value="Engine">Engine</option>
+          <option value="Steward/Galley">Steward/Galley</option>
+          <option value="Operations/Port">Operations/Port</option>
+          <option value="Marine/Offshore">Marine/Offshore</option>
+          <option value="Other">Other</option>
+        </select>
+        <select id="entry" onchange="renderJobs()">
+          <option value="">All Experience Levels</option>
+          <option value="true">Entry-Level Friendly</option>
+        </select>
+      </div>
+      <div class="grid" id="jobs-grid"></div>
+    </div>
+
+    <div id="employers-view" style="display:none;">
+      <div class="controls">
+        <input id="eq" type="search" placeholder="Search employer, region, or segment..." oninput="renderEmployers()" />
+        <select id="eentry" onchange="renderEmployers()">
+          <option value="">All Employers</option>
+          <option value="true">Entry-Level Friendly</option>
+        </select>
+      </div>
+      <div class="grid" id="employers-grid"></div>
+    </div>
+  </main>
+
+  <script>
+    let jobsData = [];
+    let employersData = [];
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, c => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[c]));
+    }
+
+    function switchTab(tab) {
+      const isJobs = tab === "jobs";
+      document.getElementById("tab-jobs").classList.toggle("active", isJobs);
+      document.getElementById("tab-employers").classList.toggle("active", !isJobs);
+      document.getElementById("jobs-view").style.display = isJobs ? "" : "none";
+      document.getElementById("employers-view").style.display = isJobs ? "none" : "";
+    }
+
+    function renderJobs() {
+      const q = document.getElementById("q").value.trim().toLowerCase();
+      const dept = document.getElementById("dept").value;
+      const entryOnly = document.getElementById("entry").value === "true";
+
+      const filtered = jobsData.filter(j => {
+        const tags = j.tags || {};
+        if (dept && tags.department !== dept) return false;
+        if (entryOnly && !tags.entry_level_friendly) return false;
+        if (q) {
+          const hay = [
+            j.company, j.title, j.location, tags.department,
+            tags.summary, ...(tags.credentials_mentioned || [])
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const grid = document.getElementById("jobs-grid");
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty">No matching open roles found right now.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(j => {
+        const tags = j.tags || {};
+        const creds = Array.isArray(tags.credentials_mentioned) ? tags.credentials_mentioned : [];
+        return `
+          <article class="card">
+            <div class="card-top">
+              <span class="company">${esc(j.company)}</span>
+              <span class="meta">First seen ${esc(j.first_seen || "")}</span>
+            </div>
+            <h2 class="title">${esc(j.title)}</h2>
+            <div class="meta">${esc(j.location || "Location listed on portal")}</div>
+            <div class="tags">
+              ${tags.department ? `<span class="tag">${esc(tags.department)}</span>` : ""}
+              ${tags.entry_level_friendly ? `<span class="tag entry">Entry-Level Friendly</span>` : ""}
+              ${creds.map(c => `<span class="tag">${esc(c)}</span>`).join("")}
+            </div>
+            ${tags.summary ? `<p class="summary">${esc(tags.summary)}</p>` : ""}
+            ${j.apply_url ? `<a class="apply" href="${esc(j.apply_url)}" target="_blank" rel="noopener">View &amp; Apply &rarr;</a>` : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderEmployers() {
+      const q = document.getElementById("eq").value.trim().toLowerCase();
+      const entryOnly = document.getElementById("eentry").value === "true";
+
+      const filtered = employersData.filter(e => {
+        const isEntry = ["true", "yes", "1"].includes(String(e["Entry-Level Friendly"] || "").trim().toLowerCase());
+        if (entryOnly && !isEntry) return false;
+        if (q) {
+          const hay = [
+            e["Employer"], e["Region / HQ"], e["Vessel Segment"], e["ATS"], e["Notes"]
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const grid = document.getElementById("employers-grid");
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="empty">No matching employers found.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(e => {
+        const url = e["Career URL"] || e["Website"] || "";
+        const isEntry = ["true", "yes", "1"].includes(String(e["Entry-Level Friendly"] || "").trim().toLowerCase());
+        return `
+          <article class="card">
+            <div class="card-top">
+              <span class="company">${esc(e["Vessel Segment"] || "Maritime Employer")}</span>
+              <span class="meta">${esc(e["Region / HQ"] || "")}</span>
+            </div>
+            <h2 class="title">${esc(e["Employer"])}</h2>
+            <div class="tags">
+              ${isEntry ? `<span class="tag entry">Entry-Level Friendly</span>` : ""}
+              ${e["ATS"] ? `<span class="tag">${esc(e["ATS"])}</span>` : ""}
+            </div>
+            ${e["Notes"] ? `<p class="summary">${esc(e["Notes"])}</p>` : ""}
+            ${url ? `<a class="apply" href="${esc(url)}" target="_blank" rel="noopener">Career Page &rarr;</a>` : ""}
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      try {
+        const [jobsRes, empRes] = await Promise.all([
+          fetch("../data/jobs.json", { cache: "no-store" }),
+          fetch("../data/employers.json", { cache: "no-store" })
+        ]);
+        jobsData = jobsRes.ok ? await jobsRes.json() : [];
+        const empJson = empRes.ok ? await empRes.json() : {};
+        employersData = Array.isArray(empJson.employers) ? empJson.employers : [];
+        const updated = empJson.updated_at ? new Date(empJson.updated_at).toLocaleString() : "recently";
+        document.getElementById("sync-status").textContent =
+          `${jobsData.length} active roles across ${employersData.length} tracked employers · Last synced ${updated}`;
+      } catch (err) {
+        document.getElementById("sync-status").textContent =
+          "Directory ready — run Daily Maritime Job Sync to populate data/jobs.json and data/employers.json.";
+      }
+      renderJobs();
+      renderEmployers();
+    }
+
+    init();
+  </script>
+</body>
+</html>
