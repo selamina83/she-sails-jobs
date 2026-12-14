@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-12T14:23:51.550260+00:00",
+  "updated_at": "2026-12-14T02:20:36.191794+00:00",
   "collector_errors": [
-    {
-      "company": "Fairwater",
-      "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
-      "ats": "Workday",
-      "url": "https://fairwater.wd503.myworkdayjobs.com/Fairwater",
-      "error": "429 Client Error: Too Many Requests for url: https://fairwater.wd503.myworkdayjobs.com/wday/cxs/fairwater/Fairwater/jobs"
-    },
     {
       "company": "Oregon State University",
       "portal_key": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site",
@@ -51,13 +44,6 @@
       "error": "520 Server Error: <none> for url: https://www.classicharborline.com/"
     },
     {
-      "company": "Colonna's Shipyard",
-      "portal_key": "colonnaship.com",
-      "ats": "Static",
-      "url": "https://www.colonnaship.com/shipyard-careers/",
-      "error": "HTTPSConnectionPool(host='www.colonnaship.com', port=443): Read timed out. (read timeout=20)"
-    },
-    {
       "company": "Consolidated Grain & Barge (CGB)",
       "portal_key": "cgb.wd5.myworkdayjobs.com/en-us/cgb_careers/introduceyourself",
       "ats": "Workday",
@@ -77,6 +63,13 @@
       "ats": "Static",
       "url": "https://diamondjack.com/jobs.php",
       "error": "502 Server Error: Bad Gateway for url: https://diamondjack.com/jobs.php"
+    },
+    {
+      "company": "Durocher Marine (Kokosing)",
+      "portal_key": "kokosing.wd5.myworkdayjobs.com/kokosing_external_career_site",
+      "ats": "Workday",
+      "url": "https://kokosing.wd5.myworkdayjobs.com/Kokosing_External_Career_Site",
+      "error": "429 Client Error: Too Many Requests for url: https://kokosing.wd5.myworkdayjobs.com/wday/cxs/kokosing/Kokosing_External_Career_Site/jobs"
     },
     {
       "company": "Ergon Marine & Industrial Supply",
@@ -119,13 +112,6 @@
       "ats": "Static",
       "url": "https://ibu.org/maritime-jobs/",
       "error": "HTTPSConnectionPool(host='ibu.org', port=443): Max retries exceeded with url: /maritime-jobs/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify faile"
-    },
-    {
-      "company": "LeBeouf Bros. Towing",
-      "portal_key": "lebeouftowing.com",
-      "ats": "Static",
-      "url": "https://www.lebeouftowing.com/dry-dock-application/",
-      "error": "403 Client Error: Forbidden for url: https://www.lebeouftowing.com/dry-dock-application/"
     },
     {
       "company": "Los Angeles Maritime Institute (LAMI)",
@@ -198,13 +184,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://porthouston.wd5.myworkdayjobs.com/wday/cxs/porthouston/External_Careers/jobs"
     },
     {
-      "company": "Port of Jacksonville (JAXPORT)",
-      "portal_key": "jaxport.com",
-      "ats": "Static",
-      "url": "https://www.jaxport.com/corporate/jobs/",
-      "error": "HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /corporate/jobs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7ac9c6acd4"
-    },
-    {
       "company": "Port of Long Beach (POLB)",
       "portal_key": "polb.com",
       "ats": "Static",
@@ -216,7 +195,7 @@
       "portal_key": "allianceground.wd1.myworkdayjobs.com/en-us/agi_careers",
       "ats": "Workday",
       "url": "https://allianceground.wd1.myworkdayjobs.com/en-US/AGI_Careers/?locations=952e72fd3c1110021df4c1cfd6cb0000",
-      "error": "405 Client Error: Method Not Allowed for url: https://allianceground.wd1.myworkdayjobs.com/wday/cxs/allianceground//jobs"
+      "error": "429 Client Error: Too Many Requests for url: https://allianceground.wd1.myworkdayjobs.com/wday/cxs/allianceground//jobs"
     },
     {
       "company": "River Salvage Company",
@@ -247,21 +226,28 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
+      "company": "US Ocean LLC",
+      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
+      "ats": "Workday",
+      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
+      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
+    },
+    {
+      "company": "Western Towboat Company",
+      "portal_key": "westerntowboat.com",
+      "ats": "Static",
+      "url": "https://www.westerntowboat.com/employment.html",
+      "error": "HTTPSConnectionPool(host='www.westerntowboat.com', port=443): Max retries exceeded with url: /employment.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westerntowboat.com', port=443) a"
+    },
+    {
       "company": "Crowley",
       "portal_key": "crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl",
       "ats": "Taleo",
       "url": "https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331",
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331\nCall log:\n  - navigating to \"https://crowley.taleo.ne"
-    },
-    {
-      "company": "Young Brothers (Saltchuk)",
-      "portal_key": "recruiting.adp.com/srccar/public/isilogin.guid",
-      "ats": "ADP",
-      "url": "https://recruiting.adp.com/srccar/public/isilogin.guid?GUID=&METHOD=GET&REALMOID=06-5f6b178c-b011-1022-a4bf-8500b9840000&SMAGENTNAME=-SM-BHacJqh%2BH3Frwvh7PHr4Kl3l8lokKvPKkIxR0Dcc%2FqKGo6Czfp5LI0TksG1mrkeK&SMAUTHREASON=0&TYPE=33554433&__tx_annotation=false&c=2148913&d=InternalCareerSite#",
-      "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
     }
   ],
-  "total_active_jobs": 1248,
-  "new_jobs_tagged": 52,
-  "retagged_jobs": 2437
+  "total_active_jobs": 1697,
+  "new_jobs_tagged": 1193,
+  "retagged_jobs": 1193
 }
