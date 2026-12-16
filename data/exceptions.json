@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-16T04:56:24.360310+00:00",
+  "updated_at": "2026-12-16T20:09:51.516206+00:00",
   "collector_errors": [
-    {
-      "company": "Fairwater",
-      "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
-      "ats": "Workday",
-      "url": "https://fairwater.wd503.myworkdayjobs.com/Fairwater",
-      "error": "429 Client Error: Too Many Requests for url: https://fairwater.wd503.myworkdayjobs.com/wday/cxs/fairwater/Fairwater/jobs"
-    },
     {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
@@ -48,7 +41,7 @@
       "portal_key": "cgb.wd5.myworkdayjobs.com/en-us/cgb_careers/introduceyourself",
       "ats": "Workday",
       "url": "https://cgb.wd5.myworkdayjobs.com/en-US/CGB_Careers/introduceYourself",
-      "error": "404 Client Error: Not Found for url: https://cgb.wd5.myworkdayjobs.com/wday/cxs/cgb/introduceYourself/jobs"
+      "error": "429 Client Error: Too Many Requests for url: https://cgb.wd5.myworkdayjobs.com/wday/cxs/cgb/introduceYourself/jobs"
     },
     {
       "company": "Detroit/Wayne County Port Authority",
@@ -100,13 +93,6 @@
       "error": "520 Server Error: <none> for url: https://www.gdiving.com/about/employment/"
     },
     {
-      "company": "Great Lakes Fleet (Cleveland-Cliffs)",
-      "portal_key": "careers.clevelandcliffs.com",
-      "ats": "Static",
-      "url": "https://careers.clevelandcliffs.com/who-we-are/",
-      "error": "403 Client Error: Forbidden for url: https://careers.clevelandcliffs.com/who-we-are/"
-    },
-    {
       "company": "LeBeouf Bros. Towing",
       "portal_key": "lebeouftowing.com",
       "ats": "Static",
@@ -140,6 +126,13 @@
       "ats": "Static",
       "url": "https://www.msc.usff.navy.mil/Organization/Employment/",
       "error": "403 Client Error: Forbidden for url: https://www.msc.usff.navy.mil/Organization/Employment/"
+    },
+    {
+      "company": "New York Waterway",
+      "portal_key": "nywaterway.com",
+      "ats": "Static",
+      "url": "https://www.nywaterway.com/Employment.aspx",
+      "error": "522 Server Error: <none> for url: https://www.nywaterway.com/Employment.aspx"
     },
     {
       "company": "Next Generation Logistics, LLC",
@@ -177,6 +170,13 @@
       "error": "429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
     },
     {
+      "company": "Port of Charleston (SCSPA)",
+      "portal_key": "instagram.com",
+      "ats": "Static",
+      "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fscports%2F&is_from_rle",
+      "error": "429 Client Error: Too Many Requests for url: https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fscports%2F&is_from_rle"
+    },
+    {
       "company": "Port of Houston Authority",
       "portal_key": "porthouston.wd5.myworkdayjobs.com/external_careers",
       "ats": "Workday",
@@ -202,7 +202,7 @@
       "portal_key": "reinauer.com",
       "ats": "Static",
       "url": "https://www.reinauer.com/?tabindex=5&tabid=13",
-      "error": "HTTPSConnectionPool(host='www.reinauer.com', port=443): Max retries exceeded with url: /?tabindex=5&tabid=13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.reinauer.com', port=443) at 0x756"
+      "error": "HTTPSConnectionPool(host='www.reinauer.com', port=443): Max retries exceeded with url: /?tabindex=5&tabid=13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.reinauer.com', port=443) at 0x74b"
     },
     {
       "company": "River Salvage Company",
@@ -216,7 +216,7 @@
       "portal_key": "sbaybarge.com",
       "ats": "Static",
       "url": "http://www.sbaybarge.com/",
-      "error": "HTTPConnectionPool(host='www.sbaybarge.com', port=80): Read timed out. (read timeout=20)"
+      "error": "403 Client Error: Forbidden for url: http://www.sbaybarge.com/"
     },
     {
       "company": "Settoon Towing",
@@ -240,14 +240,28 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
+      "company": "US Ocean LLC",
+      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
+      "ats": "Workday",
+      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
+      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
+    },
+    {
       "company": "Crowley",
       "portal_key": "crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl",
       "ats": "Taleo",
       "url": "https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331",
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331\nCall log:\n  - navigating to \"https://crowley.taleo.ne"
+    },
+    {
+      "company": "Young Brothers (Saltchuk)",
+      "portal_key": "recruiting.adp.com/srccar/public/isilogin.guid",
+      "ats": "ADP",
+      "url": "https://recruiting.adp.com/srccar/public/isilogin.guid?GUID=&METHOD=GET&REALMOID=06-5f6b178c-b011-1022-a4bf-8500b9840000&SMAGENTNAME=-SM-BHacJqh%2BH3Frwvh7PHr4Kl3l8lokKvPKkIxR0Dcc%2FqKGo6Czfp5LI0TksG1mrkeK&SMAUTHREASON=0&TYPE=33554433&__tx_annotation=false&c=2148913&d=InternalCareerSite#",
+      "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
     }
   ],
-  "total_active_jobs": 2021,
-  "new_jobs_tagged": 647,
-  "retagged_jobs": 647
+  "total_active_jobs": 2060,
+  "new_jobs_tagged": 537,
+  "retagged_jobs": 537
 }

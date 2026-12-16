@@ -390,6 +390,48 @@
     }
   },
   {
+    "uid": "recruiting.paylocity.com/recruiting/jobs/all/9df4d712-1f57-4d78-8590-2b095c58e211/dann-marine-towing::https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "company": "Dann Marine Towing",
+    "portal_key": "recruiting.paylocity.com/recruiting/jobs/all/9df4d712-1f57-4d78-8590-2b095c58e211/dann-marine-towing",
+    "ats": "Paylocity",
+    "req_id": "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "title": "More information",
+    "location": "",
+    "apply_url": "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "More information"
+    }
+  },
+  {
+    "uid": "recruiting.paylocity.com/recruiting/jobs/all/4cab93c7-83c4-49ef-89d2-3d985fc0a4b7/elliott-bay-design-group-llc::https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "company": "Elliott Bay Design Group (EBDG)",
+    "portal_key": "recruiting.paylocity.com/recruiting/jobs/all/4cab93c7-83c4-49ef-89d2-3d985fc0a4b7/elliott-bay-design-group-llc",
+    "ats": "Paylocity",
+    "req_id": "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "title": "More information",
+    "location": "",
+    "apply_url": "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "More information"
+    }
+  },
+  {
     "uid": "portpascagoula.com::https://portpascagoula.com/career/facilities-technician-operations-facilities/#c",
     "company": "Port of Pascagoula",
     "portal_key": "portpascagoula.com",
@@ -853,6 +895,86 @@
     }
   },
   {
+    "uid": "mikehooks.com::https://mikehooks.com/events/career-fair/",
+    "company": "Mike Hooks LLC",
+    "portal_key": "mikehooks.com",
+    "ats": "Static",
+    "req_id": "https://mikehooks.com/events/career-fair/",
+    "title": "Career Fair",
+    "location": "",
+    "apply_url": "https://mikehooks.com/events/career-fair/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": true,
+      "summary": "This is an event announcement for a maritime company career fair seeking crew and staff."
+    }
+  },
+  {
+    "uid": "mikehooks.com::https://mikehooks.com/careers/",
+    "company": "Mike Hooks LLC",
+    "portal_key": "mikehooks.com",
+    "ats": "Static",
+    "req_id": "https://mikehooks.com/careers/",
+    "title": "Careers",
+    "location": "",
+    "apply_url": "https://mikehooks.com/careers/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": true,
+      "summary": "This is the main career page for a maritime dredging and marine construction company."
+    }
+  },
+  {
+    "uid": "midwestterminals.com::https://midwestterminals.com/careers/#mwt-openings",
+    "company": "Midwest Terminals of Toledo",
+    "portal_key": "midwestterminals.com",
+    "ats": "Static",
+    "req_id": "https://midwestterminals.com/careers/#mwt-openings",
+    "title": "See open positions",
+    "location": "",
+    "apply_url": "https://midwestterminals.com/careers/#mwt-openings",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": true,
+      "summary": "This is the primary career and open positions portal for terminal and port operations."
+    }
+  },
+  {
+    "uid": "midwestterminals.com::https://midwestterminals.com/careers/#mwt-applyForm",
+    "company": "Midwest Terminals of Toledo",
+    "portal_key": "midwestterminals.com",
+    "ats": "Static",
+    "req_id": "https://midwestterminals.com/careers/#mwt-applyForm",
+    "title": "Apply now \u2193",
+    "location": "",
+    "apply_url": "https://midwestterminals.com/careers/#mwt-applyForm",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": true,
+      "summary": "This is the direct application form link for terminal operations employment opportunities."
+    }
+  },
+  {
     "uid": "mbdllc.net::https://www.mbdllc.net/careers",
     "company": "Matthews Brothers Dredging",
     "portal_key": "mbdllc.net",
@@ -932,6 +1054,26 @@
       "department": "Marine/Offshore",
       "entry_level_friendly": true,
       "summary": "This is the job board landing page for a ship repair and shipyard company."
+    }
+  },
+  {
+    "uid": "marisco.net::https://www.marisco.net/copy-of-job-human-resources-director-1",
+    "company": "Marisco",
+    "portal_key": "marisco.net",
+    "ats": "Static",
+    "req_id": "https://www.marisco.net/copy-of-job-human-resources-director-1",
+    "title": "More Info",
+    "location": "",
+    "apply_url": "https://www.marisco.net/copy-of-job-human-resources-director-1",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "summary": "This is a human resources management role at a shipyard company."
     }
   },
   {
@@ -1015,6 +1157,27 @@
     }
   },
   {
+    "uid": "maherterminals.com::http://www.millenniummarinerail.com/",
+    "company": "Maher Terminals",
+    "portal_key": "maherterminals.com",
+    "ats": "Static",
+    "req_id": "http://www.millenniummarinerail.com/",
+    "title": "Millennium Marine Rail",
+    "location": "",
+    "apply_url": "http://www.millenniummarinerail.com/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "Millennium Marine Rail provides rail and intermodal operations support for marine terminals."
+    }
+  },
+  {
     "uid": "magnoliafleet.com::https://magnoliafleet.com/employment/",
     "company": "Magnolia Fleet, LLC",
     "portal_key": "magnoliafleet.com",
@@ -1056,6 +1219,90 @@
     }
   },
   {
+    "uid": "kingcounty.gov::https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/perm",
+    "company": "King County Water Taxi",
+    "portal_key": "kingcounty.gov",
+    "ats": "Static",
+    "req_id": "https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/perm",
+    "title": "Fire and special event permit",
+    "location": "",
+    "apply_url": "https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/permit-forms-application-materials/fire-permits",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Fire and special event permit"
+    }
+  },
+  {
+    "uid": "kingcounty.gov::https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job#ma",
+    "company": "King County Water Taxi",
+    "portal_key": "kingcounty.gov",
+    "ats": "Static",
+    "req_id": "https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job#ma",
+    "title": "Skip to main content",
+    "location": "",
+    "apply_url": "https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job#maincontent",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Skip to main content"
+    }
+  },
+  {
+    "uid": "kingcounty.gov::https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job",
+    "company": "King County Water Taxi",
+    "portal_key": "kingcounty.gov",
+    "ats": "Static",
+    "req_id": "https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job",
+    "title": "Here's how you know",
+    "location": "",
+    "apply_url": "https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Here's how you know"
+    }
+  },
+  {
+    "uid": "kingcounty.gov::https://kingcounty.gov/en/court/district-court/courts-jails-legal-system/passpor",
+    "company": "King County Water Taxi",
+    "portal_key": "kingcounty.gov",
+    "ats": "Static",
+    "req_id": "https://kingcounty.gov/en/court/district-court/courts-jails-legal-system/passpor",
+    "title": "Apply for a passport",
+    "location": "",
+    "apply_url": "https://kingcounty.gov/en/court/district-court/courts-jails-legal-system/passports",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Apply for a passport"
+    }
+  },
+  {
     "uid": "keywestexpress.net::https://www.keywestexpress.net/jobs",
     "company": "Key West Express",
     "portal_key": "keywestexpress.net",
@@ -1074,6 +1321,111 @@
       "entry_level_friendly": true,
       "credentials_mentioned": [],
       "summary": "Job opportunities page for passenger vessel operations at Key West Express."
+    }
+  },
+  {
+    "uid": "kelleysislandferry.com::https://kelleysislandferry.com/privacy-policy/",
+    "company": "Kelleys Island Ferry Boat Line",
+    "portal_key": "kelleysislandferry.com",
+    "ats": "Static",
+    "req_id": "https://kelleysislandferry.com/privacy-policy/",
+    "title": "Privacy & Cookie Statement",
+    "location": "",
+    "apply_url": "https://kelleysislandferry.com/privacy-policy/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Privacy & Cookie Statement"
+    }
+  },
+  {
+    "uid": "kelleysislandferry.com::https://cookiedatabase.org/tcf/purposes/",
+    "company": "Kelleys Island Ferry Boat Line",
+    "portal_key": "kelleysislandferry.com",
+    "ats": "Static",
+    "req_id": "https://cookiedatabase.org/tcf/purposes/",
+    "title": "Read more about these purposes",
+    "location": "",
+    "apply_url": "https://cookiedatabase.org/tcf/purposes/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Read more about these purposes"
+    }
+  },
+  {
+    "uid": "jtcleary.com::https://jtcleary.com/wp-content/uploads/2022/12/Project-Engineer-JTC-1.pdf",
+    "company": "JT Cleary (Tully Group)",
+    "portal_key": "jtcleary.com",
+    "ats": "Static",
+    "req_id": "https://jtcleary.com/wp-content/uploads/2022/12/Project-Engineer-JTC-1.pdf",
+    "title": "Learn More (PDF)",
+    "location": "",
+    "apply_url": "https://jtcleary.com/wp-content/uploads/2022/12/Project-Engineer-JTC-1.pdf",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Learn More (PDF)"
+    }
+  },
+  {
+    "uid": "jtcleary.com::http://www.nspe.org/",
+    "company": "JT Cleary (Tully Group)",
+    "portal_key": "jtcleary.com",
+    "ats": "Static",
+    "req_id": "http://www.nspe.org/",
+    "title": "National Society of Professional Engineers",
+    "location": "",
+    "apply_url": "http://www.nspe.org/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "National Society of Professional Engineers"
+    }
+  },
+  {
+    "uid": "jtcleary.com::http://www.asce.org/",
+    "company": "JT Cleary (Tully Group)",
+    "portal_key": "jtcleary.com",
+    "ats": "Static",
+    "req_id": "http://www.asce.org/",
+    "title": "American Society of Civil Engineers",
+    "location": "",
+    "apply_url": "http://www.asce.org/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "American Society of Civil Engineers"
     }
   },
   {
@@ -1109,7 +1461,7 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -1158,6 +1510,27 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "The Cybersecurity Manager oversees information security programs to protect shipyard infrastructure and defense systems."
+    }
+  },
+  {
+    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Marine-Electrician-J1-J4-VA-23523/1459110000",
+    "company": "General Dynamics NASSCO",
+    "portal_key": "jobs.nassco.com",
+    "ats": "Static",
+    "req_id": "https://jobs.nassco.com/job/Norfolk-Marine-Electrician-J1-J4-VA-23523/1459110000",
+    "title": "Marine Electrician J1-J4",
+    "location": "",
+    "apply_url": "https://jobs.nassco.com/job/Norfolk-Marine-Electrician-J1-J4-VA-23523/1459110000/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Engine",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "Perform electrical installation, repair, and troubleshooting on marine vessels and shipyard projects."
     }
   },
   {
@@ -1224,6 +1597,29 @@
     }
   },
   {
+    "uid": "jobs.lever.co/lindblad-expeditions::c33fad97-85b1-4d0b-9f4a-d5228ee84368",
+    "company": "National Geographic\u2013Lindblad",
+    "portal_key": "jobs.lever.co/lindblad-expeditions",
+    "ats": "Lever",
+    "req_id": "c33fad97-85b1-4d0b-9f4a-d5228ee84368",
+    "title": "Licensed Assistant Engineer",
+    "location": "Alaska",
+    "apply_url": "https://jobs.lever.co/lindblad-expeditions/c33fad97-85b1-4d0b-9f4a-d5228ee84368",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Engine",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [
+        "USCG License"
+      ],
+      "summary": "Licensed Assistant Engineer needed for expedition vessel operations in Alaska."
+    }
+  },
+  {
     "uid": "jobs.lever.co/lindblad-expeditions::6567dbaa-2617-416b-a9b8-7d2aec73d4cf",
     "company": "National Geographic\u2013Lindblad",
     "portal_key": "jobs.lever.co/lindblad-expeditions",
@@ -1263,6 +1659,48 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Senior Director, Extension Revenue & Additional Services"
+    }
+  },
+  {
+    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8668",
+    "company": "NYC Ferry / Hornblower",
+    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
+    "ats": "Dayforce",
+    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8668",
+    "title": "Marine Surveyor Req# 1067",
+    "location": "",
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8668",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Marine Surveyor responsible for inspecting vessels and marine structures."
+    }
+  },
+  {
+    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8654",
+    "company": "NYC Ferry / Hornblower",
+    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
+    "ats": "Dayforce",
+    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8654",
+    "title": "Diver Req# 1065",
+    "location": "",
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8654",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Commercial Diver performing underwater marine work."
     }
   },
   {
@@ -1581,6 +2019,27 @@
     }
   },
   {
+    "uid": "ibu.org::https://ibu.org/maritime-jobs/#fl-main-content",
+    "company": "Inlandboatmen's Union of the Pacific (IBU)",
+    "portal_key": "ibu.org",
+    "ats": "Static",
+    "req_id": "https://ibu.org/maritime-jobs/#fl-main-content",
+    "title": "Skip to content",
+    "location": "",
+    "apply_url": "https://ibu.org/maritime-jobs/#fl-main-content",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Skip to content"
+    }
+  },
+  {
     "uid": "ibu.org::https://ibu.org/maritime-jobs/",
     "company": "Inlandboatmen's Union of the Pacific (IBU)",
     "portal_key": "ibu.org",
@@ -1623,6 +2082,27 @@
     }
   },
   {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/vetted/RedirectToVetted",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/vetted/RedirectToVetted",
+    "title": "Go to Background Investigation",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/vetted/RedirectToVetted",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Go to Background Investigation"
+    }
+  },
+  {
     "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/home/privacypolicy",
     "company": "Golden Gate Ferry (GGBHTD)",
     "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
@@ -1644,6 +2124,216 @@
     }
   },
   {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/profilesettings",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/profilesettings",
+    "title": "Profile",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/profilesettings",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Profile"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/jobs/5489693/manager-of-traffi",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/jobs/5489693/manager-of-traffi",
+    "title": "Manager of Traffic Engineering & Transit Facilities",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/jobs/5489693/manager-of-traffic-engineering-transit-facilities",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Manager of Traffic Engineering & Transit Facilities"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/jobs/5448107/accountant",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/jobs/5448107/accountant",
+    "title": "Accountant",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/jobs/5448107/accountant",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Accountant"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/jobs/5251585/chief-building-ma",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/jobs/5251585/chief-building-ma",
+    "title": "Chief Building Maintenance",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/jobs/5251585/chief-building-maintenance",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Chief Building Maintenance"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/jobs/5199805/electrician",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/jobs/5199805/electrician",
+    "title": "Electrician",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/jobs/5199805/electrician",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Electrician"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/jobs/5167113/communications-el",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/jobs/5167113/communications-el",
+    "title": "Communications Electronics Technician",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/jobs/5167113/communications-electronics-technician",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Communications Electronics Technician"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/inbox",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/inbox",
+    "title": "Inbox",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/inbox",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Inbox"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/applications/submitted",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/applications/submitted",
+    "title": "Applications",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/applications/submitted",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Applications"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate/applications/accountsettings",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate/applications/accountsettings",
+    "title": "Account",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate/applications/accountsettings",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Account"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/careers/goldengate",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/careers/goldengate",
+    "title": "Golden Gate Bridge, Highway and Transportation District",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/careers/goldengate",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Golden Gate Bridge, Highway and Transportation District"
+    }
+  },
+  {
     "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/app/signin?returnUrl=%2Fcareers%2Fgoldengate%3Fjo",
     "company": "Golden Gate Ferry (GGBHTD)",
     "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
@@ -1662,6 +2352,48 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Sign In"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.governmentjobs.com/app/forgot-password",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.governmentjobs.com/app/forgot-password",
+    "title": "Reset password",
+    "location": "",
+    "apply_url": "https://www.governmentjobs.com/app/forgot-password",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Reset password"
+    }
+  },
+  {
+    "uid": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master::https://www.goldengate.org/district/careers/equal-employment-opportunity/",
+    "company": "Golden Gate Ferry (GGBHTD)",
+    "portal_key": "governmentjobs.com/careers/goldengate/jobs/5512986/casual-vessel-master",
+    "ats": "GovernmentJobs",
+    "req_id": "https://www.goldengate.org/district/careers/equal-employment-opportunity/",
+    "title": "https://www.goldengate.org/district/careers/equal-employment-opportunity/",
+    "location": "",
+    "apply_url": "https://www.goldengate.org/district/careers/equal-employment-opportunity/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "https://www.goldengate.org/district/careers/equal-employment-opportunity/"
     }
   },
   {
@@ -1728,6 +2460,132 @@
     }
   },
   {
+    "uid": "fairwater.wd503.myworkdayjobs.com/fairwater::R2668",
+    "company": "Fairwater",
+    "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
+    "ats": "Workday",
+    "req_id": "R2668",
+    "title": "Technical Superintendent, Tankers",
+    "location": "Dania Beach, FL",
+    "apply_url": "https://fairwater.wd503.myworkdayjobs.com/job/Dania-Beach-FL/Technical-Superintendent--Tankers_R2668",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Technical Superintendent responsible for vessel maintenance, repairs, and tanker fleet operations."
+    }
+  },
+  {
+    "uid": "fairwater.wd503.myworkdayjobs.com/fairwater::R2667",
+    "company": "Fairwater",
+    "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
+    "ats": "Workday",
+    "req_id": "R2667",
+    "title": "Health & Safety Coordinator",
+    "location": "Dania Beach, FL",
+    "apply_url": "https://fairwater.wd503.myworkdayjobs.com/job/Dania-Beach-FL/Health---Safety-Coordinator_R2667",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Health and Safety Coordinator supporting maritime office and vessel safety compliance."
+    }
+  },
+  {
+    "uid": "fairwater.wd503.myworkdayjobs.com/fairwater::R2662",
+    "company": "Fairwater",
+    "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
+    "ats": "Workday",
+    "req_id": "R2662",
+    "title": "Technical Manager, Tankers",
+    "location": "Dania Beach, FL",
+    "apply_url": "https://fairwater.wd503.myworkdayjobs.com/job/Dania-Beach-FL/Technical-Manager--Tankers_R2662",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Technical Manager overseeing tanker fleet engineering, maintenance, and operations."
+    }
+  },
+  {
+    "uid": "fairwater.wd503.myworkdayjobs.com/fairwater::R2650",
+    "company": "Fairwater",
+    "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
+    "ats": "Workday",
+    "req_id": "R2650",
+    "title": "Technical Manager - ATB's",
+    "location": "Dania Beach, FL",
+    "apply_url": "https://fairwater.wd503.myworkdayjobs.com/job/Dania-Beach-FL/Technical-Manager---ATB-s_R2650",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Technical Manager overseeing Articulated Tug-Barge (ATB) fleet operations and engineering."
+    }
+  },
+  {
+    "uid": "enbisso.com::https://www.enbisso.com/careers/#content",
+    "company": "Bisso Marine / E.N. Bisso & Son",
+    "portal_key": "enbisso.com",
+    "ats": "Static",
+    "req_id": "https://www.enbisso.com/careers/#content",
+    "title": "Skip to content",
+    "location": "",
+    "apply_url": "https://www.enbisso.com/careers/#content",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Skip to content"
+    }
+  },
+  {
+    "uid": "enbisso.com::https://www.enbisso.com/careers/",
+    "company": "Bisso Marine / E.N. Bisso & Son",
+    "portal_key": "enbisso.com",
+    "ats": "Static",
+    "req_id": "https://www.enbisso.com/careers/",
+    "title": "Careers",
+    "location": "",
+    "apply_url": "https://www.enbisso.com/careers/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Careers"
+    }
+  },
+  {
     "uid": "edsv.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/tc-join::https://www.mcdermott.com/Careers/Our-Culture",
     "company": "McDermott International",
     "portal_key": "edsv.fa.us2.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/tc-join",
@@ -1791,6 +2649,27 @@
     }
   },
   {
+    "uid": "dayforcehcm.com/candidateportal/en-us/ssc::https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47384",
+    "company": "Savage Inland Marine",
+    "portal_key": "dayforcehcm.com/candidateportal/en-us/ssc",
+    "ats": "Dayforce",
+    "req_id": "https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47384",
+    "title": "Equipment Operator Req# 14874",
+    "location": "",
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47384",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "Equipment Operator handling industrial machinery at port facilities."
+    }
+  },
+  {
     "uid": "dayforcehcm.com/candidateportal/en-us/ssc::https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/46973",
     "company": "Savage Inland Marine",
     "portal_key": "dayforcehcm.com/candidateportal/en-us/ssc",
@@ -1802,7 +2681,7 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Marine/Offshore",
@@ -1811,6 +2690,27 @@
         "TWIC"
       ],
       "summary": "This role involves operating transload equipment at a terminal or marine facility."
+    }
+  },
+  {
+    "uid": "dayforcehcm.com/candidateportal/en-us/lynden/site/candidateportal::https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/29429",
+    "company": "Alaska Marine Lines (Lynden)",
+    "portal_key": "dayforcehcm.com/candidateportal/en-us/lynden/site/candidateportal",
+    "ats": "Dayforce",
+    "req_id": "https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/29429",
+    "title": "President Req# 1980",
+    "location": "",
+    "apply_url": "https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/29429",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Corporate executive leadership role serving as President for Alaska Marine Lines."
     }
   },
   {
@@ -1877,6 +2777,258 @@
     }
   },
   {
+    "uid": "crewnetwork.com::https://www.crewnetwork.com/looking-for-crew",
+    "company": "The Crew Network",
+    "portal_key": "crewnetwork.com",
+    "ats": "Static",
+    "req_id": "https://www.crewnetwork.com/looking-for-crew",
+    "title": "Looking For Crew",
+    "location": "",
+    "apply_url": "https://www.crewnetwork.com/looking-for-crew",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "This is a crew recruitment link for yacht owners and captains looking to hire crew."
+    }
+  },
+  {
+    "uid": "crewnetwork.com::https://www.crewnetwork.com/looking-for-a-job",
+    "company": "The Crew Network",
+    "portal_key": "crewnetwork.com",
+    "ats": "Static",
+    "req_id": "https://www.crewnetwork.com/looking-for-a-job",
+    "title": "Looking for a Job",
+    "location": "",
+    "apply_url": "https://www.crewnetwork.com/looking-for-a-job",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "This is a maritime job search portal link for mariners seeking employment on yachts."
+    }
+  },
+  {
+    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/jobs-in-yachting",
+    "company": "The Crew Network",
+    "portal_key": "crewnetwork.com",
+    "ats": "Static",
+    "req_id": "https://www.crewnetwork.com/career-in-yachting/jobs-in-yachting",
+    "title": "Jobs In Yachting",
+    "location": "",
+    "apply_url": "https://www.crewnetwork.com/career-in-yachting/jobs-in-yachting",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "Browse available job openings and crew opportunities within the yachting industry."
+    }
+  },
+  {
+    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting",
+    "company": "The Crew Network",
+    "portal_key": "crewnetwork.com",
+    "ats": "Static",
+    "req_id": "https://www.crewnetwork.com/career-in-yachting",
+    "title": "Career in Yachting",
+    "location": "",
+    "apply_url": "https://www.crewnetwork.com/career-in-yachting",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "This is an informational landing page about starting a career in the yachting industry."
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://www.crewfinders.com/yacht-crew-referral-terms.shtml",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://www.crewfinders.com/yacht-crew-referral-terms.shtml",
+    "title": "Referral Agreement",
+    "location": "",
+    "apply_url": "https://www.crewfinders.com/yacht-crew-referral-terms.shtml",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Referral Agreement"
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://www.crewfinders.com/yacht-crew-placement.shtml",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://www.crewfinders.com/yacht-crew-placement.shtml",
+    "title": "Placement",
+    "location": "",
+    "apply_url": "https://www.crewfinders.com/yacht-crew-placement.shtml",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Placement"
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://www.crewfinders.com/yacht-crew-obligations.shtml",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://www.crewfinders.com/yacht-crew-obligations.shtml",
+    "title": "Crew Obligations",
+    "location": "",
+    "apply_url": "https://www.crewfinders.com/yacht-crew-obligations.shtml",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Crew Obligations"
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://www.crewfinders.com/yacht-crew-information.shtml",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://www.crewfinders.com/yacht-crew-information.shtml",
+    "title": "Crew Info",
+    "location": "",
+    "apply_url": "https://www.crewfinders.com/yacht-crew-information.shtml",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Crew Info"
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://www.crewfinders.com/index.htm",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://www.crewfinders.com/index.htm",
+    "title": "Home",
+    "location": "",
+    "apply_url": "https://www.crewfinders.com/index.htm",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Home"
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://www.crewfinders.com/frequently-asked-questions-yacht-jobs.shtml",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://www.crewfinders.com/frequently-asked-questions-yacht-jobs.shtml",
+    "title": "Pages",
+    "location": "",
+    "apply_url": "https://www.crewfinders.com/frequently-asked-questions-yacht-jobs.shtml",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Pages"
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://data.crewfinders.com/crewLogon/index.cfm?r=4",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://data.crewfinders.com/crewLogon/index.cfm?r=4",
+    "title": "Log In",
+    "location": "",
+    "apply_url": "https://data.crewfinders.com/crewLogon/index.cfm?r=4",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Log In"
+    }
+  },
+  {
+    "uid": "crewfinders.com::https://data.crewfinders.com/crewLogon/crew_register_1.cfm",
+    "company": "Crewfinders International",
+    "portal_key": "crewfinders.com",
+    "ats": "Static",
+    "req_id": "https://data.crewfinders.com/crewLogon/crew_register_1.cfm",
+    "title": "Register",
+    "location": "",
+    "apply_url": "https://data.crewfinders.com/crewLogon/crew_register_1.cfm",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Register"
+    }
+  },
+  {
     "uid": "couvilliongrp.com::https://www.couvilliongrp.com/careers/accounts-receivable-clerk-administrative-a",
     "company": "Couvillion Group",
     "portal_key": "couvilliongrp.com",
@@ -1894,6 +3046,90 @@
       "department": "Operations/Port",
       "entry_level_friendly": true,
       "summary": "This is an administrative and accounting support role located in Belle Chasse."
+    }
+  },
+  {
+    "uid": "couvilliongrp.com::https://www.couvilliongrp.com/careers",
+    "company": "Couvillion Group",
+    "portal_key": "couvilliongrp.com",
+    "ats": "Static",
+    "req_id": "https://www.couvilliongrp.com/careers",
+    "title": "Careers",
+    "location": "",
+    "apply_url": "https://www.couvilliongrp.com/careers",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Careers"
+    }
+  },
+  {
+    "uid": "cottrellcontracting.com::https://www.cottrellcontracting.com/careers",
+    "company": "Cottrell Contracting",
+    "portal_key": "cottrellcontracting.com",
+    "ats": "Static",
+    "req_id": "https://www.cottrellcontracting.com/careers",
+    "title": "Careers",
+    "location": "",
+    "apply_url": "https://www.cottrellcontracting.com/careers",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Careers"
+    }
+  },
+  {
+    "uid": "cottrellcontracting.com::https://www.cottrellcontracting.com/career-opertunite",
+    "company": "Cottrell Contracting",
+    "portal_key": "cottrellcontracting.com",
+    "ats": "Static",
+    "req_id": "https://www.cottrellcontracting.com/career-opertunite",
+    "title": "Career Opportunities",
+    "location": "",
+    "apply_url": "https://www.cottrellcontracting.com/career-opertunite",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Career Opportunities"
+    }
+  },
+  {
+    "uid": "cottoncrews.com::https://www.linkedin.com/in/cottoncrews/",
+    "company": "Cotton Crews",
+    "portal_key": "cottoncrews.com",
+    "ats": "Static",
+    "req_id": "https://www.linkedin.com/in/cottoncrews/",
+    "title": "LinkedIn",
+    "location": "",
+    "apply_url": "https://www.linkedin.com/in/cottoncrews/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "LinkedIn"
     }
   },
   {
@@ -1981,6 +3217,27 @@
     }
   },
   {
+    "uid": "cottoncrews.com::https://www.cottoncrews.com/contact-us/",
+    "company": "Cotton Crews",
+    "portal_key": "cottoncrews.com",
+    "ats": "Static",
+    "req_id": "https://www.cottoncrews.com/contact-us/",
+    "title": "Contact Us",
+    "location": "",
+    "apply_url": "https://www.cottoncrews.com/contact-us/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Contact Us"
+    }
+  },
+  {
     "uid": "cottoncrews.com::https://www.cottoncrews.com/app-guide/",
     "company": "Cotton Crews",
     "portal_key": "cottoncrews.com",
@@ -1999,6 +3256,90 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Cotton Crews Apps"
+    }
+  },
+  {
+    "uid": "cottoncrews.com::https://play.google.com/store/apps/details?id=com.cottoncrewjobs.app",
+    "company": "Cotton Crews",
+    "portal_key": "cottoncrews.com",
+    "ats": "Static",
+    "req_id": "https://play.google.com/store/apps/details?id=com.cottoncrewjobs.app",
+    "title": "Google Play",
+    "location": "",
+    "apply_url": "https://play.google.com/store/apps/details?id=com.cottoncrewjobs.app",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Google Play"
+    }
+  },
+  {
+    "uid": "cottoncrews.com::https://itunes.apple.com/us/app/cotton-crew-jobs-yacht-jobs/id1434388671?ls=1&mt",
+    "company": "Cotton Crews",
+    "portal_key": "cottoncrews.com",
+    "ats": "Static",
+    "req_id": "https://itunes.apple.com/us/app/cotton-crew-jobs-yacht-jobs/id1434388671?ls=1&mt",
+    "title": "App Store",
+    "location": "",
+    "apply_url": "https://itunes.apple.com/us/app/cotton-crew-jobs-yacht-jobs/id1434388671?ls=1&mt=8",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "App Store"
+    }
+  },
+  {
+    "uid": "cottoncrews.com::http://www.instagram.com/CottonCrews",
+    "company": "Cotton Crews",
+    "portal_key": "cottoncrews.com",
+    "ats": "Static",
+    "req_id": "http://www.instagram.com/CottonCrews",
+    "title": "Instagram",
+    "location": "",
+    "apply_url": "http://www.instagram.com/CottonCrews",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Instagram"
+    }
+  },
+  {
+    "uid": "cottoncrews.com::http://www.facebook.com/CottonCrews",
+    "company": "Cotton Crews",
+    "portal_key": "cottoncrews.com",
+    "ats": "Static",
+    "req_id": "http://www.facebook.com/CottonCrews",
+    "title": "Facebook",
+    "location": "",
+    "apply_url": "http://www.facebook.com/CottonCrews",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Facebook"
     }
   },
   {
@@ -2128,6 +3469,27 @@
     }
   },
   {
+    "uid": "cohoferry.com::https://www.cohoferry.com/careers",
+    "company": "Black Ball Ferry Line",
+    "portal_key": "cohoferry.com",
+    "ats": "Static",
+    "req_id": "https://www.cohoferry.com/careers",
+    "title": "Click here to continue your reservation",
+    "location": "",
+    "apply_url": "https://www.cohoferry.com/careers",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Click here to continue your reservation"
+    }
+  },
+  {
     "uid": "coastaltransportation.com::https://www.coastaltransportation.com/rate-estimates",
     "company": "Coastal Transportation",
     "portal_key": "coastaltransportation.com",
@@ -2146,6 +3508,27 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Estimates"
+    }
+  },
+  {
+    "uid": "coastaltransportation.com::https://www.coastaltransportation.com/jobs#main-content",
+    "company": "Coastal Transportation",
+    "portal_key": "coastaltransportation.com",
+    "ats": "Static",
+    "req_id": "https://www.coastaltransportation.com/jobs#main-content",
+    "title": "Skip to main content",
+    "location": "",
+    "apply_url": "https://www.coastaltransportation.com/jobs#main-content",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Skip to main content"
     }
   },
   {
@@ -2212,6 +3595,615 @@
     }
   },
   {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/vessels/",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/vessels/",
+    "title": "VESSELS",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/vessels/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "VESSELS"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/terms-of-use/",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/terms-of-use/",
+    "title": "TERMS",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/terms-of-use/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "TERMS"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/services/",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/services/",
+    "title": "SERVICES",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/services/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "SERVICES"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/privacy-policy/",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/privacy-policy/",
+    "title": "PRIVACY",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/privacy-policy/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "PRIVACY"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/contact-us/",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/contact-us/",
+    "title": "CONTACT US",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/contact-us/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "CONTACT US"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/about-us/",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/about-us/",
+    "title": "ABOUT",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/about-us/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "ABOUT"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/#content",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/#content",
+    "title": "Skip to content",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/#content",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Skip to content"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com/",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com/",
+    "title": "HOME",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "HOME"
+    }
+  },
+  {
+    "uid": "coastalcrewboats.com::https://coastalcrewboats.com",
+    "company": "Coastal Crewboats",
+    "portal_key": "coastalcrewboats.com",
+    "ats": "Static",
+    "req_id": "https://coastalcrewboats.com",
+    "title": "Coastal Crewboats, Inc.",
+    "location": "",
+    "apply_url": "https://coastalcrewboats.com",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Coastal Crewboats, Inc."
+    }
+  },
+  {
+    "uid": "centralmarinelogistics.com::https://www.centralmarinelogistics.com/careers/#content",
+    "company": "Central Marine Logistics",
+    "portal_key": "centralmarinelogistics.com",
+    "ats": "Static",
+    "req_id": "https://www.centralmarinelogistics.com/careers/#content",
+    "title": "Skip to content",
+    "location": "",
+    "apply_url": "https://www.centralmarinelogistics.com/careers/#content",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Skip to content"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/sanexen-careers-home/jobs?page=1&tags1=Sanexen%20Se",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/sanexen-careers-home/jobs?page=1&tags1=Sanexen%20Se",
+    "title": "OUR CAREERS",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/sanexen-careers-home/jobs?page=1&tags1=Sanexen%20Services%20Environnementaux%20Inc.%7CSanexen%20Water,%20Inc.",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "OUR CAREERS"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/sanexen-careers-home",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/sanexen-careers-home",
+    "title": "Home Page",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/sanexen-careers-home",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Home Page"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/logistec-careers-home/locations",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/logistec-careers-home/locations",
+    "title": "Locations",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/logistec-careers-home/locations",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Locations"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/logistec-careers-home/jobs?page=1&tags1=Logistec%20",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/logistec-careers-home/jobs?page=1&tags1=Logistec%20",
+    "title": "9935 de Ch\u00e2teauneuf Street Entrance 1- Suite 200 Brossard, QC J4Z 3V4",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/logistec-careers-home/jobs?page=1&tags1=Logistec%20Corporation&tags4=Ontario",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "9935 de Ch\u00e2teauneuf Street Entrance 1- Suite 200 Brossard, QC J4Z 3V4"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/logistec-careers-home/jobs?lang=fr-CA",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/logistec-careers-home/jobs?lang=fr-CA",
+    "title": "Fran\u00e7ais",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/logistec-careers-home/jobs?lang=fr-CA",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Fran\u00e7ais"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/logistec-careers-home/jobs?lang=es-MX",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/logistec-careers-home/jobs?lang=es-MX",
+    "title": "Espa\u00f1ol",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/logistec-careers-home/jobs?lang=es-MX",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Espa\u00f1ol"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/logistec-careers-home/jobs?lang=en-US",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/logistec-careers-home/jobs?lang=en-US",
+    "title": "English",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/logistec-careers-home/jobs?lang=en-US",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "English"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/logistec-careers-home/categories",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/logistec-careers-home/categories",
+    "title": "Categories",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/logistec-careers-home/categories",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Categories"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/life-at-sanexen",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/life-at-sanexen",
+    "title": "BENEFITS",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/life-at-sanexen",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "BENEFITS"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/jobs?page=1&tags2=United%20States",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/jobs?page=1&tags2=United%20States",
+    "title": "UNITED STATES",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/jobs?page=1&tags2=United%20States",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "UNITED STATES"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/jobs?page=1&tags1=Sanexen%20Services%20Environnemen",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/jobs?page=1&tags1=Sanexen%20Services%20Environnemen",
+    "title": "CANADA",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/jobs?page=1&tags1=Sanexen%20Services%20Environnementaux%20Inc.%7CSanexen%20Water,%20Inc.&tags2=Canada",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "CANADA"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/gsm-careers-home/jobs?page=1&tags1=Gulf%20Stream%20",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/gsm-careers-home/jobs?page=1&tags1=Gulf%20Stream%20",
+    "title": "JOB SEARCH",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/gsm-careers-home/jobs?page=1&tags1=Gulf%20Stream%20Marine,%20INC",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "JOB SEARCH"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/gsm-careers-home",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/gsm-careers-home",
+    "title": "Home Page",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/gsm-careers-home",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Home Page"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/gsm-benefits",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/gsm-benefits",
+    "title": "BENEFITS",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/gsm-benefits",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "BENEFITS"
+    }
+  },
+  {
+    "uid": "careers.logistec.com::https://careers.logistec.com/",
+    "company": "Logistec USA",
+    "portal_key": "careers.logistec.com",
+    "ats": "Static",
+    "req_id": "https://careers.logistec.com/",
+    "title": "Project Managers",
+    "location": "",
+    "apply_url": "https://careers.logistec.com/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Project Managers"
+    }
+  },
+  {
+    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/viewalljobs/",
+    "company": "Huntington Ingalls Industries (Newport News)",
+    "portal_key": "careers.huntingtoningalls.com",
+    "ats": "Static",
+    "req_id": "https://careers.huntingtoningalls.com/viewalljobs/",
+    "title": "View All Jobs",
+    "location": "",
+    "apply_url": "https://careers.huntingtoningalls.com/viewalljobs/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "View All Jobs"
+    }
+  },
+  {
+    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/search/?q=%22Entity%3A+Ingalls+Shipbuildin",
+    "company": "Huntington Ingalls Industries (Newport News)",
+    "portal_key": "careers.huntingtoningalls.com",
+    "ats": "Static",
+    "req_id": "https://careers.huntingtoningalls.com/search/?q=%22Entity%3A+Ingalls+Shipbuildin",
+    "title": "Title",
+    "location": "",
+    "apply_url": "https://careers.huntingtoningalls.com/search/?q=%22Entity%3A+Ingalls+Shipbuilding%22&sortColumn=sort_title&sortDirection=desc#hdrTitleButton",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Title"
+    }
+  },
+  {
+    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-PROJECT-MANAGEMENT-2-Miss/1",
+    "company": "Huntington Ingalls Industries (Newport News)",
+    "portal_key": "careers.huntingtoningalls.com",
+    "ats": "Static",
+    "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-PROJECT-MANAGEMENT-2-Miss/1",
+    "title": "PROJECT MANAGEMENT 2",
+    "location": "",
+    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PROJECT-MANAGEMENT-2-Miss/1459245400/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "PROJECT MANAGEMENT 2"
+    }
+  },
+  {
+    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-GENERAL-FOREMAN-WELDING-Mis",
+    "company": "Huntington Ingalls Industries (Newport News)",
+    "portal_key": "careers.huntingtoningalls.com",
+    "ats": "Static",
+    "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-GENERAL-FOREMAN-WELDING-Mis",
+    "title": "GENERAL FOREMAN WELDING",
+    "location": "",
+    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-GENERAL-FOREMAN-WELDING-Miss/1458786600/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "GENERAL FOREMAN WELDING"
+    }
+  },
+  {
     "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-GENERAL-FOREMAN-SHIPFITTER-",
     "company": "Huntington Ingalls Industries (Newport News)",
     "portal_key": "careers.huntingtoningalls.com",
@@ -2265,7 +4257,7 @@
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Engine",
@@ -2314,6 +4306,342 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Analyzes and improves business processes for shipyard operations."
+    }
+  },
+  {
+    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/",
+    "company": "Huntington Ingalls Industries (Newport News)",
+    "portal_key": "careers.huntingtoningalls.com",
+    "ats": "Static",
+    "req_id": "https://careers.huntingtoningalls.com/",
+    "title": "Home",
+    "location": "",
+    "apply_url": "https://careers.huntingtoningalls.com/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Home"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/workplace-culture/#corevalues",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/workplace-culture/#corevalues",
+    "title": "Core Values",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/workplace-culture/#corevalues",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Core Values"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/workplace-culture/#Veterans",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/workplace-culture/#Veterans",
+    "title": "Veterans",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/workplace-culture/#Veterans",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Veterans"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/workplace-culture/#Ourculture",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/workplace-culture/#Ourculture",
+    "title": "Our Culture",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/workplace-culture/#Ourculture",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Our Culture"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/who-we-are/#tab-ba8432bfc049fe45095",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/who-we-are/#tab-ba8432bfc049fe45095",
+    "title": "Our Commitment to Our Team",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/who-we-are/#tab-ba8432bfc049fe45095",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Our Commitment to Our Team"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/who-we-are/#tab-9340a400b5dd8955fde",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/who-we-are/#tab-9340a400b5dd8955fde",
+    "title": "Our History",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/who-we-are/#tab-9340a400b5dd8955fde",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Our History"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/who-we-are/#tab-6ed11bdc8ada07100da",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/who-we-are/#tab-6ed11bdc8ada07100da",
+    "title": "Who We Are",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/who-we-are/#tab-6ed11bdc8ada07100da",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Who We Are"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/our-hiring-process/#WhattoExpect",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/our-hiring-process/#WhattoExpect",
+    "title": "What to Expect",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/our-hiring-process/#WhattoExpect",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "What to Expect"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/our-hiring-process/",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/our-hiring-process/",
+    "title": "Our Hiring Process",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/our-hiring-process/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Our Hiring Process"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/job-search-results/",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/job-search-results/",
+    "title": "All Jobs",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/job-search-results/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "All Jobs"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/career-paths/#Training",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/career-paths/#Training",
+    "title": "Training",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/career-paths/#Training",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Training"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/career-paths/#EnvironmentalEfforts",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/career-paths/#EnvironmentalEfforts",
+    "title": "Environmental Efforts",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/career-paths/#EnvironmentalEfforts",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Environmental Efforts"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/career-paths/#EngineeringResearch",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/career-paths/#EngineeringResearch",
+    "title": "Engineering/Research",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/career-paths/#EngineeringResearch",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Engineering/Research"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/career-paths/#EarlyCareers",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/career-paths/#EarlyCareers",
+    "title": "Early Careers",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/career-paths/#EarlyCareers",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Early Careers"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/career-paths/",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/career-paths/",
+    "title": "Career Paths",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/career-paths/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Career Paths"
+    }
+  },
+  {
+    "uid": "careers.clevelandcliffs.com::https://careers.clevelandcliffs.com/#join-our-talent-community",
+    "company": "Great Lakes Fleet (Cleveland-Cliffs)",
+    "portal_key": "careers.clevelandcliffs.com",
+    "ats": "Static",
+    "req_id": "https://careers.clevelandcliffs.com/#join-our-talent-community",
+    "title": "Talent Community",
+    "location": "",
+    "apply_url": "https://careers.clevelandcliffs.com/#join-our-talent-community",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Talent Community"
     }
   },
   {
@@ -2377,6 +4705,27 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Marine Assurance Superintendent London, United Kingdom"
+    }
+  },
+  {
+    "uid": "careers.chevron.com::https://careers.chevron.com/job/houston/ot-cybersecurity-engineer/38138/10468948",
+    "company": "Chevron Marine",
+    "portal_key": "careers.chevron.com",
+    "ats": "Static",
+    "req_id": "https://careers.chevron.com/job/houston/ot-cybersecurity-engineer/38138/10468948",
+    "title": "OT Cybersecurity Engineer Houston, Texas",
+    "location": "",
+    "apply_url": "https://careers.chevron.com/job/houston/ot-cybersecurity-engineer/38138/104689482496",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Marine/Offshore",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Operational Technology Cybersecurity Engineer supporting marine and offshore assets."
     }
   },
   {
@@ -2968,6 +5317,321 @@
     }
   },
   {
+    "uid": "bayengineeringinc.com::https://www.bayengineeringinc.com/team",
+    "company": "Bay Engineering",
+    "portal_key": "bayengineeringinc.com",
+    "ats": "Static",
+    "req_id": "https://www.bayengineeringinc.com/team",
+    "title": "Team",
+    "location": "",
+    "apply_url": "https://www.bayengineeringinc.com/team",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Team"
+    }
+  },
+  {
+    "uid": "bayengineeringinc.com::https://www.bayengineeringinc.com/services",
+    "company": "Bay Engineering",
+    "portal_key": "bayengineeringinc.com",
+    "ats": "Static",
+    "req_id": "https://www.bayengineeringinc.com/services",
+    "title": "Services",
+    "location": "",
+    "apply_url": "https://www.bayengineeringinc.com/services",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Services"
+    }
+  },
+  {
+    "uid": "bayengineeringinc.com::https://www.bayengineeringinc.com/projects",
+    "company": "Bay Engineering",
+    "portal_key": "bayengineeringinc.com",
+    "ats": "Static",
+    "req_id": "https://www.bayengineeringinc.com/projects",
+    "title": "Projects",
+    "location": "",
+    "apply_url": "https://www.bayengineeringinc.com/projects",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Projects"
+    }
+  },
+  {
+    "uid": "bayengineeringinc.com::https://www.bayengineeringinc.com/history",
+    "company": "Bay Engineering",
+    "portal_key": "bayengineeringinc.com",
+    "ats": "Static",
+    "req_id": "https://www.bayengineeringinc.com/history",
+    "title": "History",
+    "location": "",
+    "apply_url": "https://www.bayengineeringinc.com/history",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "History"
+    }
+  },
+  {
+    "uid": "bayengineeringinc.com::https://www.bayengineeringinc.com/contact",
+    "company": "Bay Engineering",
+    "portal_key": "bayengineeringinc.com",
+    "ats": "Static",
+    "req_id": "https://www.bayengineeringinc.com/contact",
+    "title": "Contact",
+    "location": "",
+    "apply_url": "https://www.bayengineeringinc.com/contact",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Contact"
+    }
+  },
+  {
+    "uid": "bayengineeringinc.com::https://www.bayengineeringinc.com/career",
+    "company": "Bay Engineering",
+    "portal_key": "bayengineeringinc.com",
+    "ats": "Static",
+    "req_id": "https://www.bayengineeringinc.com/career",
+    "title": "Career",
+    "location": "",
+    "apply_url": "https://www.bayengineeringinc.com/career",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Career"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/vietnam",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/vietnam",
+    "title": "Vietnam Careers",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/vietnam",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Vietnam Careers"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/usa",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/usa",
+    "title": "USA Careers",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/usa",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "USA Careers"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/sites/jobs/files/documents/Austal%20USA%20Anti-traffi",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/sites/jobs/files/documents/Austal%20USA%20Anti-traffi",
+    "title": "Anti-Trafficking Policy",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/sites/jobs/files/documents/Austal%20USA%20Anti-trafficking%20Policy%20Compliance%20Plan.pdf",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Anti-Trafficking Policy"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/philippines",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/philippines",
+    "title": "Philippines Careers",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/philippines",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Philippines Careers"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/contact-us",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/contact-us",
+    "title": "Contact Us",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/contact-us",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Contact Us"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/careers-austal",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/careers-austal",
+    "title": "Careers Home",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/careers-austal",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Careers Home"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/australia",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/australia",
+    "title": "Australia Careers",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/australia",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Australia Careers"
+    }
+  },
+  {
+    "uid": "austaljobs.com::https://www.austaljobs.com/?utm_source=austal.com&amp;utm_medium=menu&amp;utm_ca",
+    "company": "Austal USA",
+    "portal_key": "austaljobs.com",
+    "ats": "Static",
+    "req_id": "https://www.austaljobs.com/?utm_source=austal.com&amp;utm_medium=menu&amp;utm_ca",
+    "title": "Skip to main content",
+    "location": "",
+    "apply_url": "https://www.austaljobs.com/?utm_source=austal.com&amp;utm_medium=menu&amp;utm_campaign=recruitment#main-content",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Other",
+      "entry_level_friendly": false,
+      "credentials_mentioned": [],
+      "summary": "Skip to main content"
+    }
+  },
+  {
+    "uid": "ariesmarine.com::https://ariesmarine.com/careers/submit-documents/",
+    "company": "Aries Marine Corporation",
+    "portal_key": "ariesmarine.com",
+    "ats": "Static",
+    "req_id": "https://ariesmarine.com/careers/submit-documents/",
+    "title": "Submit Employment Documents",
+    "location": "",
+    "apply_url": "https://ariesmarine.com/careers/submit-documents/",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "active",
+    "missing_streak": 0,
+    "tags": {
+      "is_relevant_maritime": true,
+      "department": "Operations/Port",
+      "entry_level_friendly": true,
+      "credentials_mentioned": [],
+      "summary": "Document submission page for employment at Aries Marine Corporation."
+    }
+  },
+  {
     "uid": "amarinecorp.com::https://amarinecorp.com/career-opportunities/",
     "company": "American Marine Corporation",
     "portal_key": "amarinecorp.com",
@@ -3028,27 +5692,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Engineering & standards"
-    }
-  },
-  {
-    "uid": "usajobs.gov::https://www.usajobs.gov/event/5808",
-    "company": "USAJOBS",
-    "portal_key": "usajobs.gov",
-    "ats": "USAJOBS",
-    "req_id": "https://www.usajobs.gov/event/5808",
-    "title": "Office of Field Operations San Diego CBPO Recruitment Webinar",
-    "location": "",
-    "apply_url": "https://www.usajobs.gov/event/5808",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Office of Field Operations San Diego CBPO Recruitment Webinar"
     }
   },
   {
@@ -3175,69 +5818,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Search"
-    }
-  },
-  {
-    "uid": "usajobs.gov::https://www.usajobs.gov/Event/5818",
-    "company": "USAJOBS",
-    "portal_key": "usajobs.gov",
-    "ats": "USAJOBS",
-    "req_id": "https://www.usajobs.gov/Event/5818",
-    "title": "IHS Division of Sanitation Facilities Construction - How to Apply",
-    "location": "",
-    "apply_url": "https://www.usajobs.gov/Event/5818",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "IHS Division of Sanitation Facilities Construction - How to Apply"
-    }
-  },
-  {
-    "uid": "usajobs.gov::https://www.usajobs.gov/Event/5808",
-    "company": "USAJOBS",
-    "portal_key": "usajobs.gov",
-    "ats": "USAJOBS",
-    "req_id": "https://www.usajobs.gov/Event/5808",
-    "title": "More information",
-    "location": "",
-    "apply_url": "https://www.usajobs.gov/Event/5808",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "More information"
-    }
-  },
-  {
-    "uid": "usajobs.gov::https://www.usajobs.gov/Event/5780",
-    "company": "USAJOBS",
-    "portal_key": "usajobs.gov",
-    "ats": "USAJOBS",
-    "req_id": "https://www.usajobs.gov/Event/5780",
-    "title": "Navigating the Federal Hiring Process: Creating Your 2-Page Resume",
-    "location": "",
-    "apply_url": "https://www.usajobs.gov/Event/5780",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Navigating the Federal Hiring Process: Creating Your 2-Page Resume"
     }
   },
   {
@@ -3448,27 +6028,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Computer science"
-    }
-  },
-  {
-    "uid": "usajobs.gov::https://careers.cbp.gov/",
-    "company": "USAJOBS",
-    "portal_key": "usajobs.gov",
-    "ats": "USAJOBS",
-    "req_id": "https://careers.cbp.gov/",
-    "title": "Customs and Border Protection",
-    "location": "",
-    "apply_url": "https://careers.cbp.gov/",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Customs and Border Protection"
     }
   },
   {
@@ -4247,26 +6806,6 @@
     }
   },
   {
-    "uid": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site::2_Locations",
-    "company": "Oregon State University",
-    "portal_key": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site",
-    "ats": "Workday",
-    "req_id": "2_Locations",
-    "title": "Power Systems Manager",
-    "location": "",
-    "apply_url": "https://oregonstate.wd501.myworkdayjobs.com/job/Newport-Campus/Power-Systems-Manager_JR0001802",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Engine",
-      "entry_level_friendly": false,
-      "summary": "This is a power systems manager role located at the Oregon State University Newport Campus near marine facilities."
-    }
-  },
-  {
     "uid": "nycl.com::https://nycl.com/careers",
     "company": "Circle Line Sightseeing Cruises",
     "portal_key": "nycl.com",
@@ -4789,27 +7328,6 @@
       "entry_level_friendly": true,
       "credentials_mentioned": [],
       "summary": "Temporary shipyard mechanical services role assisting with vessel repairs."
-    }
-  },
-  {
-    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Structural-Welder-J1-J4-%28DAY-SHIFT%29-VA-2",
-    "company": "General Dynamics NASSCO",
-    "portal_key": "jobs.nassco.com",
-    "ats": "Static",
-    "req_id": "https://jobs.nassco.com/job/Norfolk-Structural-Welder-J1-J4-%28DAY-SHIFT%29-VA-2",
-    "title": "Structural Welder J1-J4 (DAY SHIFT)",
-    "location": "",
-    "apply_url": "https://jobs.nassco.com/job/Norfolk-Structural-Welder-J1-J4-%28DAY-SHIFT%29-VA-23523/1432083800/",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Engine",
-      "entry_level_friendly": true,
-      "credentials_mentioned": [],
-      "summary": "Perform structural welding duties in a shipyard environment."
     }
   },
   {
@@ -5805,7 +8323,7 @@
     "portal_key": "ebfr.fa.us2.oraclecloud.com/hcmui/candidateexperience",
     "ats": "Taleo",
     "req_id": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/jobs",
-    "title": "All Jobs (290)",
+    "title": "All Jobs (291)",
     "location": "",
     "apply_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/jobs",
     "first_seen": "2026-12-15",
@@ -5923,27 +8441,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Driver, CDL A - Trucking Req# 14790"
-    }
-  },
-  {
-    "uid": "dayforcehcm.com/candidateportal/en-us/lynden/site/candidateportal::https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/28900",
-    "company": "Alaska Marine Lines (Lynden)",
-    "portal_key": "dayforcehcm.com/candidateportal/en-us/lynden/site/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/28900",
-    "title": "Parts & Inventory Coordinator Req# 1925",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/28900",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Parts & Inventory Coordinator Req# 1925"
     }
   },
   {
@@ -6498,7 +8995,7 @@
     "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-PROD-PLNG-AND-SCHEDULER-1-M",
     "title": "PROD PLNG AND SCHEDULER 1",
     "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PROD-PLNG-AND-SCHEDULER-1-Miss/1456455400/",
+    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PROD-PLNG-AND-SCHEDULER-1-Miss/1458791200/",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-16",
     "status": "active",
@@ -6517,9 +9014,9 @@
     "portal_key": "careers.huntingtoningalls.com",
     "ats": "Static",
     "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-PROCUREMENT-PLNG-CONTROL-RE",
-    "title": "PROCUREMENT PLNG CONTROL REP 2",
+    "title": "PROCUREMENT PLNG CONTROL REP 1",
     "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PROCUREMENT-PLNG-CONTROL-REP-2-Miss/1456758800/",
+    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PROCUREMENT-PLNG-CONTROL-REP-1-Miss/1456456700/",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-16",
     "status": "active",
@@ -6656,342 +9153,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Skip to content"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R835",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R835",
-    "title": "Financial Management Analyst",
-    "location": "New Orleans, LA",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/New-Orleans-LA/Financial-Managment-Analyst_R835",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Financial Management Analyst"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R834",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R834",
-    "title": "Crew Coordinator",
-    "location": "Belle Chasse, LA",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Belle-Chasse-LA/Crew-Coordinator_R834-1",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Crew Coordinator"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R833",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R833",
-    "title": "Deck Cargo Services Administrative Assistant",
-    "location": "New Orleans, LA",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/New-Orleans-LA/Deck-Cargo-Services-Administrative-Assistant_R833-1",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Deck Cargo Services Administrative Assistant"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R830",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R830",
-    "title": "Field Operations Dispatcher",
-    "location": "Sulphur, LA",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Sulphur-LA/Field-Operations-Dispatcher_R830-2",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Field Operations Dispatcher"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R823",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R823",
-    "title": "Barge Readiness Technician",
-    "location": "2 Locations",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Baton-Rouge-LA/Barge-Readiness-Technician_R823",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Barge Readiness Technician"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R822",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R822",
-    "title": "Laboratory Sampling Technician",
-    "location": "Channahon, IL",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Channahon-IL/Laboratory-Sampling-Technician_R822",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Laboratory Sampling Technician"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R821",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R821",
-    "title": "Operations Manager - Vessel Tanking",
-    "location": "Houston, TX",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Houston-TX/Operations-Manager---Tanking_R821-1",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Operations Manager - Vessel Tanking"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R820",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R820",
-    "title": "Shore Tankerman",
-    "location": "2 Locations",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Sulphur-LA/Shore-Tankerman_R820",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Shore Tankerman"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R819",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R819",
-    "title": "Shipyard Project Manager",
-    "location": "New Orleans, LA",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/New-Orleans-LA/Shipyard-Project-Manager_R819",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Shipyard Project Manager"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R816",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R816",
-    "title": "Tankerman Superintendent",
-    "location": "New Orleans, LA",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/New-Orleans-LA/Tankerman-Superintendent_R816",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Tankerman Superintendent"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R814",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R814",
-    "title": "Shore Tankerman",
-    "location": "2 Locations",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Baytown-TX/Shore-Tankerman_R814",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Shore Tankerman"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R813",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R813",
-    "title": "Shore Tankerman",
-    "location": "3 Locations",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Joliet-IL/Shore-Tankerman_R813-1",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Shore Tankerman"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R806",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R806",
-    "title": "Shore Tankerman",
-    "location": "2 Locations",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/New-Orleans-LA/Shore-Tankerman_R806",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Shore Tankerman"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R804",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R804",
-    "title": "Cook",
-    "location": "US Inland Waterways",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/US-Inland-Waterways/Cook_R804",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Cook"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R797",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R797",
-    "title": "Accounts Payable Supervisor",
-    "location": "New Orleans, LA",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/New-Orleans-LA/Accounts-Payable-Supervisor_R797",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Accounts Payable Supervisor"
-    }
-  },
-  {
-    "uid": "canalbarge.wd5.myworkdayjobs.com/cbc::R790",
-    "company": "Canal Barge Company",
-    "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
-    "ats": "Workday",
-    "req_id": "R790",
-    "title": "Manager - Terminal Compliance, Risk, and Quality",
-    "location": "Channahon, IL",
-    "apply_url": "https://canalbarge.wd5.myworkdayjobs.com/job/Channahon-IL/Manager---Regulatory-Compliance--Quality-and-Sustainability_R790-1",
-    "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Manager - Terminal Compliance, Risk, and Quality"
     }
   },
   {
@@ -10271,27 +12432,6 @@
     }
   },
   {
-    "uid": "usajobs.gov::https://www.usajobs.gov/",
-    "company": "USAJOBS",
-    "portal_key": "usajobs.gov",
-    "ats": "USAJOBS",
-    "req_id": "https://www.usajobs.gov/",
-    "title": "Department of Health and Human Services",
-    "location": "",
-    "apply_url": "https://www.usajobs.gov/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Department of Health and Human Services"
-    }
-  },
-  {
     "uid": "usajobs.gov::https://www.linkedin.com/company/usajobs",
     "company": "USAJOBS",
     "portal_key": "usajobs.gov",
@@ -10597,7 +12737,7 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -14258,27 +16398,6 @@
     }
   },
   {
-    "uid": "nclh.wd108.myworkdayjobs.com/nclh_careers::JR02534",
-    "company": "Norwegian Cruise Line",
-    "portal_key": "nclh.wd108.myworkdayjobs.com/nclh_careers",
-    "ats": "Workday",
-    "req_id": "JR02534",
-    "title": "Disc Jockey",
-    "location": "Norwegian Cruise Line",
-    "apply_url": "https://nclh.wd108.myworkdayjobs.com/job/Norwegian-Cruise-Line/Disc-Jockey_JR02534-2",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": true,
-      "credentials_mentioned": [],
-      "summary": "Disc Jockey responsible for entertainment and music onboard Norwegian Cruise Line vessels."
-    }
-  },
-  {
     "uid": "nclh.wd108.myworkdayjobs.com/nclh_careers::JR02181",
     "company": "Norwegian Cruise Line",
     "portal_key": "nclh.wd108.myworkdayjobs.com/nclh_careers",
@@ -14645,7 +16764,7 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -14665,7 +16784,7 @@
     "first_seen": "2026-12-14",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -15413,7 +17532,7 @@
     "portal_key": "fa-evhj-saasfaprod1.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1",
     "ats": "Taleo",
     "req_id": "https://fa-evhj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/",
-    "title": "ALL JOBS (34)",
+    "title": "ALL JOBS (35)",
     "location": "",
     "apply_url": "https://fa-evhj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
     "first_seen": "2026-12-14",
@@ -16185,342 +18304,6 @@
     }
   },
   {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/privacy-policy/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/privacy-policy/",
-    "title": "Privacy Policy",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/privacy-policy/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Privacy Policy"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/partners-sponsors/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/partners-sponsors/",
-    "title": "Yachting Partners & Sponsors",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/partners-sponsors/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Yachting Partners & Sponsors"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/our-offices/tcn-viareggio/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/our-offices/tcn-viareggio/",
-    "title": "Learn More",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/our-offices/tcn-viareggio/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Learn More"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/our-offices/tcn-palma/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/our-offices/tcn-palma/",
-    "title": "Learn More",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/our-offices/tcn-palma/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Learn More"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/our-offices/tcn-fort-lauderdale/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/our-offices/tcn-fort-lauderdale/",
-    "title": "Learn More",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/our-offices/tcn-fort-lauderdale/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Learn More"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/our-offices/tcn-antibes/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/our-offices/tcn-antibes/",
-    "title": "Learn More",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/our-offices/tcn-antibes/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Learn More"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/our-offices/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/our-offices/",
-    "title": "recruiting teams",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/our-offices/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "recruiting teams"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/news-and-events/tcns-2026-christmas-dinner-fundraise",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/news-and-events/tcns-2026-christmas-dinner-fundraise",
-    "title": "TCN\u2019s 2026 Christmas Dinner & Fundraiser",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/news-and-events/tcns-2026-christmas-dinner-fundraiser/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "TCN\u2019s 2026 Christmas Dinner & Fundraiser"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/news-and-events/tcns-2025-christmas-dinner-fundraise",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/news-and-events/tcns-2025-christmas-dinner-fundraise",
-    "title": "TCN\u2019s 2025 Christmas Dinner & Fundraiser",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/news-and-events/tcns-2025-christmas-dinner-fundraiser/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "TCN\u2019s 2025 Christmas Dinner & Fundraiser"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/news-and-events/tcns-2024-christmas-dinner-fundraise",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/news-and-events/tcns-2024-christmas-dinner-fundraise",
-    "title": "TCN\u2019s 2024 Christmas Dinner & Fundraiser",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/news-and-events/tcns-2024-christmas-dinner-fundraiser/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "TCN\u2019s 2024 Christmas Dinner & Fundraiser"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/news-and-events/news/is-a-career-in-the-yachting-ind",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/news-and-events/news/is-a-career-in-the-yachting-ind",
-    "title": "Is a Career in the Yachting Industry a Good Fit for Me?",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/news-and-events/news/is-a-career-in-the-yachting-industry-a-good-fit-for-me/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Is a Career in the Yachting Industry a Good Fit for Me?"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/news-and-events/events/2024-tcn-christmas-dinner-rec",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/news-and-events/events/2024-tcn-christmas-dinner-rec",
-    "title": "2024 TCN Christmas Dinner \u2013 10th Edition: A Joyful Success!",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/news-and-events/events/2024-tcn-christmas-dinner-recap/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "2024 TCN Christmas Dinner \u2013 10th Edition: A Joyful Success!"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/news-and-events/crew-training-solutions-and-the-crew",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/news-and-events/crew-training-solutions-and-the-crew",
-    "title": "A Collaboration to Elevate Maritime Excellence",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/news-and-events/crew-training-solutions-and-the-crew-network-forge-a-collaboration-to-elevate-maritime-excellence/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "A Collaboration to Elevate Maritime Excellence"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/news-and-events/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/news-and-events/",
-    "title": "News & Events",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/news-and-events/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "News & Events"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/looking-for-crew/recruiting-crew-for-my-yacht/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/looking-for-crew/recruiting-crew-for-my-yacht/",
-    "title": "Recruiting Crew For My Yacht",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/looking-for-crew/recruiting-crew-for-my-yacht/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Recruiting Crew For My Yacht"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/looking-for-crew/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/looking-for-crew/",
-    "title": "Looking For Crew",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/looking-for-crew/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Looking For Crew"
-    }
-  },
-  {
     "uid": "crewnetwork.com::https://www.crewnetwork.com/looking-for-a-job/#findajob",
     "company": "The Crew Network",
     "portal_key": "crewnetwork.com",
@@ -16563,195 +18346,6 @@
     }
   },
   {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/cookie-policy/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/cookie-policy/",
-    "title": "Cookie Policy",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/cookie-policy/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Cookie Policy"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/contact-us/#contactForm",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/contact-us/#contactForm",
-    "title": "ASK A QUESTION?",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/contact-us/#contactForm",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "ASK A QUESTION?"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/contact-crew-agency-experts/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/contact-crew-agency-experts/",
-    "title": "Contact",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/contact-crew-agency-experts/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Contact"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/category/news-and-events/news/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/category/news-and-events/news/",
-    "title": "News",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/category/news-and-events/news/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "News"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/category/news-and-events/events/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/category/news-and-events/events/",
-    "title": "Events",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/category/news-and-events/events/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Events"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/category/news-and-events/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/category/news-and-events/",
-    "title": "News and Events",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/category/news-and-events/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "News and Events"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/training/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/career-in-yachting/training/",
-    "title": "Yacht Training",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/career-in-yachting/training/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Yacht Training"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/prepare-for-an-interview-in-yacht",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/career-in-yachting/prepare-for-an-interview-in-yacht",
-    "title": "Interview Tips",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/career-in-yachting/prepare-for-an-interview-in-yachting/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Interview Tips"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/jobs-in-yachting/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/career-in-yachting/jobs-in-yachting/",
-    "title": "Jobs in yachting",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/career-in-yachting/jobs-in-yachting/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Jobs in yachting"
-    }
-  },
-  {
     "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/how-to-get-experience-in-yachting",
     "company": "The Crew Network",
     "portal_key": "crewnetwork.com",
@@ -16770,90 +18364,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "How To Get Experience In Yachting?"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/faq-yacht-crew/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/career-in-yachting/faq-yacht-crew/",
-    "title": "Yachting FAQs",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/career-in-yachting/faq-yacht-crew/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Yachting FAQs"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/crew-salaries/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/career-in-yachting/crew-salaries/",
-    "title": "Crew Salaries",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/career-in-yachting/crew-salaries/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Crew Salaries"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/career-in-yachting/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/career-in-yachting/",
-    "title": "Career in Yachting",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/career-in-yachting/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Career in Yachting"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://www.crewnetwork.com/about-the-crew-network/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://www.crewnetwork.com/about-the-crew-network/",
-    "title": "The Crew Network",
-    "location": "",
-    "apply_url": "https://www.crewnetwork.com/about-the-crew-network/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "The Crew Network"
     }
   },
   {
@@ -16896,27 +18406,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Superyacht Crew"
-    }
-  },
-  {
-    "uid": "crewnetwork.com::https://crewnetwork.com/looking-for-crew/recruiting-crew-for-my-yacht/",
-    "company": "The Crew Network",
-    "portal_key": "crewnetwork.com",
-    "ats": "Static",
-    "req_id": "https://crewnetwork.com/looking-for-crew/recruiting-crew-for-my-yacht/",
-    "title": "yacht jobs",
-    "location": "",
-    "apply_url": "https://crewnetwork.com/looking-for-crew/recruiting-crew-for-my-yacht/",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "yacht jobs"
     }
   },
   {
@@ -18725,7 +20214,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -22112,27 +23601,6 @@
     }
   },
   {
-    "uid": "sealiftcommand.com::https://sealiftcommand.com/career-fair/dfd9414b349fc62fd367e66935a9b4abc8a37f597",
-    "company": "Military Sealift Command",
-    "portal_key": "sealiftcommand.com",
-    "ats": "Static",
-    "req_id": "https://sealiftcommand.com/career-fair/dfd9414b349fc62fd367e66935a9b4abc8a37f597",
-    "title": "MSC Virtual Career Fair Online December 15, 2026 11am-12pm & 1pm-2pm ET",
-    "location": "",
-    "apply_url": "https://sealiftcommand.com/career-fair/dfd9414b349fc62fd367e66935a9b4abc8a37f597c714e002a4b447d209b1798",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": true,
-      "credentials_mentioned": [],
-      "summary": "Participate in the Military Sealift Command online virtual career fair for prospective mariners."
-    }
-  },
-  {
     "uid": "sealiftcommand.com::https://sealiftcommand.com/career-fair/c74b4f758a581f87ede2820bfbe36e8d336c41aaa",
     "company": "Military Sealift Command",
     "portal_key": "sealiftcommand.com",
@@ -22175,27 +23643,6 @@
     }
   },
   {
-    "uid": "sealiftcommand.com::https://sealiftcommand.com/career-fair/8e7e342e248184b97f75e7ee0e975a8607fc0f63f",
-    "company": "Military Sealift Command",
-    "portal_key": "sealiftcommand.com",
-    "ats": "Static",
-    "req_id": "https://sealiftcommand.com/career-fair/8e7e342e248184b97f75e7ee0e975a8607fc0f63f",
-    "title": "MSC Career Fair Norfolk , VA December 15, 2026 10:00 am - 12:00 pm",
-    "location": "",
-    "apply_url": "https://sealiftcommand.com/career-fair/8e7e342e248184b97f75e7ee0e975a8607fc0f63f0c54db8a3bde8facb33ef04",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": true,
-      "credentials_mentioned": [],
-      "summary": "Attend the Military Sealift Command career fair in Norfolk, VA."
-    }
-  },
-  {
     "uid": "sealiftcommand.com::https://sealiftcommand.com/career-fair/88b91e2a376ebb4eb4ebf2e75dc61ecb6fe6e0941",
     "company": "Military Sealift Command",
     "portal_key": "sealiftcommand.com",
@@ -22214,27 +23661,6 @@
       "entry_level_friendly": true,
       "credentials_mentioned": [],
       "summary": "Attend the Military Sealift Command career fair in Suffolk, VA."
-    }
-  },
-  {
-    "uid": "sealiftcommand.com::https://sealiftcommand.com/career-fair/403c7a5b7f473fdbb4120b05dd1dfa123b7879eeb",
-    "company": "Military Sealift Command",
-    "portal_key": "sealiftcommand.com",
-    "ats": "Static",
-    "req_id": "https://sealiftcommand.com/career-fair/403c7a5b7f473fdbb4120b05dd1dfa123b7879eeb",
-    "title": "MSC Career Fair Savannah , GA December 15, 2026 11am - 1pm ET (Sessions at 11am & 12pm)",
-    "location": "",
-    "apply_url": "https://sealiftcommand.com/career-fair/403c7a5b7f473fdbb4120b05dd1dfa123b7879eeb683a45477fc5ec2c9650258",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": true,
-      "credentials_mentioned": [],
-      "summary": "Attend the Military Sealift Command career fair in Savannah, GA to learn about maritime job opportunities."
     }
   },
   {
@@ -27743,7 +29169,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Operations/Port",
@@ -27913,7 +29339,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Engine",
@@ -29752,27 +31178,6 @@
     }
   },
   {
-    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/San-Diego-Student-Intern-Naval-Architect-%28Winter-2",
-    "company": "General Dynamics NASSCO",
-    "portal_key": "jobs.nassco.com",
-    "ats": "Static",
-    "req_id": "https://jobs.nassco.com/job/San-Diego-Student-Intern-Naval-Architect-%28Winter-2",
-    "title": "Student Intern - Naval Architect (Winter 2027)",
-    "location": "",
-    "apply_url": "https://jobs.nassco.com/job/San-Diego-Student-Intern-Naval-Architect-%28Winter-2027%29-CA-92108/1449146100/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Marine/Offshore",
-      "entry_level_friendly": true,
-      "credentials_mentioned": [],
-      "summary": "Student intern assisting naval architects with vessel design and engineering tasks."
-    }
-  },
-  {
     "uid": "jobs.nassco.com::https://jobs.nassco.com/job/San-Diego-Shipfitter-%28Repair%29-CA-92113/131589330",
     "company": "General Dynamics NASSCO",
     "portal_key": "jobs.nassco.com",
@@ -29826,7 +31231,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Operations/Port",
@@ -30209,26 +31614,6 @@
     }
   },
   {
-    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Sheet-Metal-Mechanic-J1-J4-%28Day-Shift-&-2n",
-    "company": "General Dynamics NASSCO",
-    "portal_key": "jobs.nassco.com",
-    "ats": "Static",
-    "req_id": "https://jobs.nassco.com/job/Norfolk-Sheet-Metal-Mechanic-J1-J4-%28Day-Shift-&-2n",
-    "title": "Sheet Metal Mechanic J1 -J4 (Day Shift & 2nd Shift)",
-    "location": "",
-    "apply_url": "https://jobs.nassco.com/job/Norfolk-Sheet-Metal-Mechanic-J1-J4-%28Day-Shift-&-2nd-Shift%29-VA-23523/1418592900/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "summary": "Fabricate, assemble, and install sheet metal components on ships."
-    }
-  },
-  {
     "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Scheduler-2-VA-23523/1414732200/",
     "company": "General Dynamics NASSCO",
     "portal_key": "jobs.nassco.com",
@@ -30292,27 +31677,6 @@
     }
   },
   {
-    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Pipefitter-J1-J4-VA-23523/1258397500/",
-    "company": "General Dynamics NASSCO",
-    "portal_key": "jobs.nassco.com",
-    "ats": "Static",
-    "req_id": "https://jobs.nassco.com/job/Norfolk-Pipefitter-J1-J4-VA-23523/1258397500/",
-    "title": "Pipefitter J1 - J4",
-    "location": "",
-    "apply_url": "https://jobs.nassco.com/job/Norfolk-Pipefitter-J1-J4-VA-23523/1258397500/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Engine",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Installs and repairs piping systems aboard ships in a shipyard environment."
-    }
-  },
-  {
     "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Pipefitter-J1-J4-%282nd-SHIFT%29-VA-23523/14",
     "company": "General Dynamics NASSCO",
     "portal_key": "jobs.nassco.com",
@@ -30331,48 +31695,6 @@
       "entry_level_friendly": true,
       "credentials_mentioned": [],
       "summary": "Pipefitter second shift position at the shipyard."
-    }
-  },
-  {
-    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Pipe-Welder-J1-J4-VA-23523/1297614100/",
-    "company": "General Dynamics NASSCO",
-    "portal_key": "jobs.nassco.com",
-    "ats": "Static",
-    "req_id": "https://jobs.nassco.com/job/Norfolk-Pipe-Welder-J1-J4-VA-23523/1297614100/",
-    "title": "Pipe Welder J1 - J4",
-    "location": "",
-    "apply_url": "https://jobs.nassco.com/job/Norfolk-Pipe-Welder-J1-J4-VA-23523/1297614100/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Engine",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Welds pipe systems on marine vessels and structures."
-    }
-  },
-  {
-    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Pipe-Welder-J1-J4-%28NIGHT-SHIFT%29-VA-23523",
-    "company": "General Dynamics NASSCO",
-    "portal_key": "jobs.nassco.com",
-    "ats": "Static",
-    "req_id": "https://jobs.nassco.com/job/Norfolk-Pipe-Welder-J1-J4-%28NIGHT-SHIFT%29-VA-23523",
-    "title": "Pipe Welder J1-J4 (NIGHT SHIFT)",
-    "location": "",
-    "apply_url": "https://jobs.nassco.com/job/Norfolk-Pipe-Welder-J1-J4-%28NIGHT-SHIFT%29-VA-23523/1432436500/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Engine",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Performs pipe welding operations during night shift hours for ship repair."
     }
   },
   {
@@ -30415,27 +31737,6 @@
       "entry_level_friendly": true,
       "credentials_mentioned": [],
       "summary": "Shipyard internship program for students or transitioning personnel."
-    }
-  },
-  {
-    "uid": "jobs.nassco.com::https://jobs.nassco.com/job/Norfolk-Insulator-J3-J4-VA-23523/1452980800/",
-    "company": "General Dynamics NASSCO",
-    "portal_key": "jobs.nassco.com",
-    "ats": "Static",
-    "req_id": "https://jobs.nassco.com/job/Norfolk-Insulator-J3-J4-VA-23523/1452980800/",
-    "title": "Insulator J3 - J4",
-    "location": "",
-    "apply_url": "https://jobs.nassco.com/job/Norfolk-Insulator-J3-J4-VA-23523/1452980800/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Engine",
-      "entry_level_friendly": true,
-      "credentials_mentioned": [],
-      "summary": "Shipyard insulator role supporting ship construction and maintenance."
     }
   },
   {
@@ -31306,7 +32607,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -31327,7 +32628,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -31348,7 +32649,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -31369,247 +32670,13 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Concession Associate - Boston Harbor City Cruises Req# 530"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8491",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8491",
-    "title": "The Landing Host - Boston Harbor City Cruises Req# 381",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8491",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "The Landing Host - Boston Harbor City Cruises Req# 381"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8487",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8487",
-    "title": "Facilities Assistant (Dock Worker) - Boston Harbor City Cruises Req# 365",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8487",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Facilities Assistant (Dock Worker) - Boston Harbor City Cruises Req# 365"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8481",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8481",
-    "title": "Food and Beverage - Restaurant Manager Req# 1041",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8481",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Food and Beverage - Restaurant Manager Req# 1041"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8477",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8477",
-    "title": "Food and Beverage - Restaurant Supervisor Req# 1040",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8477",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Food and Beverage - Restaurant Supervisor Req# 1040"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8474",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8474",
-    "title": "Chief Mate Req# 948",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8474",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Chief Mate Req# 948"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8470",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8470",
-    "title": "Marine Technician - Boston Harbor City Cruises Req# 990",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8470",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Marine Technician - Boston Harbor City Cruises Req# 990"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8467",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8467",
-    "title": "Bartender Req# 984",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8467",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Bartender Req# 984"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8462",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8462",
-    "title": "Deputy Operations Manager - FTC Req# 1039",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8462",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Deputy Operations Manager - FTC Req# 1039"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8456",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8456",
-    "title": "Second Assistant Engineer Req# 1038",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8456",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Second Assistant Engineer Req# 1038"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8452",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8452",
-    "title": "First Assistant Engineer Req# 1037",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8452",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "First Assistant Engineer Req# 1037"
-    }
-  },
-  {
-    "uid": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal::https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8448",
-    "company": "NYC Ferry / Hornblower",
-    "portal_key": "jobs.dayforcehcm.com/en-us/hornblower/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8448",
-    "title": "Relief/Casual Captain - Alcatraz Cruises Req# 682",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/hornblower/CANDIDATEPORTAL/jobs/8448",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Deck",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [
-        "Captain License",
-        "MMC"
-      ],
-      "summary": "Serve as a relief or casual captain operating vessel tours and transport."
     }
   },
   {
@@ -34642,48 +35709,6 @@
     }
   },
   {
-    "uid": "gatordredging.applicantpro.com/jobs::https://gatordredging.applicantpro.com/jobs/4276317",
-    "company": "Gator Dredging",
-    "portal_key": "gatordredging.applicantpro.com/jobs",
-    "ats": "ApplicantPro",
-    "req_id": "https://gatordredging.applicantpro.com/jobs/4276317",
-    "title": "Site Safety Health Officer (SSHO) - Previous USACE Dredging Experience Required",
-    "location": "",
-    "apply_url": "https://gatordredging.applicantpro.com/jobs/4276317",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Operations/Port",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Ensure site safety and health compliance with USACE dredging experience."
-    }
-  },
-  {
-    "uid": "frasershipyards.applicantpro.com/jobs::https://frasershipyards.applicantpro.com/jobs/4027652",
-    "company": "Fraser Shipyards",
-    "portal_key": "frasershipyards.applicantpro.com/jobs",
-    "ats": "ApplicantPro",
-    "req_id": "https://frasershipyards.applicantpro.com/jobs/4027652",
-    "title": "Safety Coordinator",
-    "location": "",
-    "apply_url": "https://frasershipyards.applicantpro.com/jobs/4027652",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Manage safety protocols, training, and compliance programs at the shipyard."
-    }
-  },
-  {
     "uid": "frasershipyards.applicantpro.com/jobs::https://frasershipyards.applicantpro.com/jobs/3577649",
     "company": "Fraser Shipyards",
     "portal_key": "frasershipyards.applicantpro.com/jobs",
@@ -35288,27 +36313,6 @@
     }
   },
   {
-    "uid": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem::JR101480",
-    "company": "Eastern Shipbuilding Group",
-    "portal_key": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem",
-    "ats": "Workday",
-    "req_id": "JR101480",
-    "title": "Equipment Operator 1/C",
-    "location": "Panama City, FL",
-    "apply_url": "https://easternshipbuilding.wd12.myworkdayjobs.com/job/Panama-City-FL/Equipment-Operator-1-C_JR101480",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Marine/Offshore",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "This is a heavy equipment operator role at a shipbuilding facility."
-    }
-  },
-  {
     "uid": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem::JR101474",
     "company": "Eastern Shipbuilding Group",
     "portal_key": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem",
@@ -35330,27 +36334,6 @@
     }
   },
   {
-    "uid": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem::JR101462",
-    "company": "Eastern Shipbuilding Group",
-    "portal_key": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem",
-    "ats": "Workday",
-    "req_id": "JR101462",
-    "title": "Press Brake Operator 1/C",
-    "location": "Panama City, FL",
-    "apply_url": "https://easternshipbuilding.wd12.myworkdayjobs.com/job/Panama-City-FL/Press-Brake-Operator-1-C_JR101462",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Operate press brake machinery for metal fabrication in a shipyard environment."
-    }
-  },
-  {
     "uid": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem::JR101451",
     "company": "Eastern Shipbuilding Group",
     "portal_key": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem",
@@ -35369,27 +36352,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Develop and maintain production schedules and plans for shipbuilding projects."
-    }
-  },
-  {
-    "uid": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem::JR101447",
-    "company": "Eastern Shipbuilding Group",
-    "portal_key": "easternshipbuilding.wd12.myworkdayjobs.com/easternshipbuildinggroupsystem",
-    "ats": "Workday",
-    "req_id": "JR101447",
-    "title": "Shipfitter 1/C",
-    "location": "Panama City, FL",
-    "apply_url": "https://easternshipbuilding.wd12.myworkdayjobs.com/job/Panama-City-FL/Shipfitter-1-C_JR101447",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Fabricate and assemble structural components for ships as a 1/C Shipfitter."
     }
   },
   {
@@ -35509,7 +36471,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Operations/Port",
@@ -36344,27 +37306,6 @@
     }
   },
   {
-    "uid": "dayforcehcm.com/candidateportal/en-us/ssc::https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47110",
-    "company": "Savage Inland Marine",
-    "portal_key": "dayforcehcm.com/candidateportal/en-us/ssc",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47110",
-    "title": "Maintenance Mechanic Req# 14814",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47110",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Maintenance Mechanic Req# 14814"
-    }
-  },
-  {
     "uid": "dayforcehcm.com/candidateportal/en-us/ssc::https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47101",
     "company": "Savage Inland Marine",
     "portal_key": "dayforcehcm.com/candidateportal/en-us/ssc",
@@ -36444,7 +37385,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Operations/Port",
@@ -36927,7 +37868,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -37081,27 +38022,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "Customs Entry Writer Req# 1923"
-    }
-  },
-  {
-    "uid": "dayforcehcm.com/candidateportal/en-us/lynden/site/candidateportal::https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/28921",
-    "company": "Alaska Marine Lines (Lynden)",
-    "portal_key": "dayforcehcm.com/candidateportal/en-us/lynden/site/candidateportal",
-    "ats": "Dayforce",
-    "req_id": "https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/28921",
-    "title": "Freight Handler - Dock to Driver Req# 1928",
-    "location": "",
-    "apply_url": "https://jobs.dayforcehcm.com/en-US/lynden/CANDIDATEPORTAL/jobs/28921",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "Freight Handler - Dock to Driver Req# 1928"
     }
   },
   {
@@ -39714,48 +40634,6 @@
     }
   },
   {
-    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-WELDER-SKILLED-Miss/1438779",
-    "company": "Huntington Ingalls Industries (Newport News)",
-    "portal_key": "careers.huntingtoningalls.com",
-    "ats": "Static",
-    "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-WELDER-SKILLED-Miss/1438779",
-    "title": "WELDER - SKILLED",
-    "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-WELDER-SKILLED-Miss/1438779700/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "WELDER - SKILLED"
-    }
-  },
-  {
-    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-WELDER-SEMI-SKILLED-Miss/14",
-    "company": "Huntington Ingalls Industries (Newport News)",
-    "portal_key": "careers.huntingtoningalls.com",
-    "ats": "Static",
-    "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-WELDER-SEMI-SKILLED-Miss/14",
-    "title": "WELDER - SEMI SKILLED",
-    "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-WELDER-SEMI-SKILLED-Miss/1438781300/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "WELDER - SEMI SKILLED"
-    }
-  },
-  {
     "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-WAREHOUSE-CLERK-%281ST-1000",
     "company": "Huntington Ingalls Industries (Newport News)",
     "portal_key": "careers.huntingtoningalls.com",
@@ -39809,34 +40687,13 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
       "entry_level_friendly": true,
       "credentials_mentioned": [],
       "summary": "Outside surveyor entry-level shipyard role."
-    }
-  },
-  {
-    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-SKILLED-ELECTRICIAN-Miss/14",
-    "company": "Huntington Ingalls Industries (Newport News)",
-    "portal_key": "careers.huntingtoningalls.com",
-    "ats": "Static",
-    "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-SKILLED-ELECTRICIAN-Miss/14",
-    "title": "SKILLED ELECTRICIAN",
-    "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-SKILLED-ELECTRICIAN-Miss/1429412700/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "SKILLED ELECTRICIAN"
     }
   },
   {
@@ -39861,27 +40718,6 @@
     }
   },
   {
-    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-PIPEWELDER-SKILLED-Miss/143",
-    "company": "Huntington Ingalls Industries (Newport News)",
-    "portal_key": "careers.huntingtoningalls.com",
-    "ats": "Static",
-    "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-PIPEWELDER-SKILLED-Miss/143",
-    "title": "PIPEWELDER SKILLED",
-    "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PIPEWELDER-SKILLED-Miss/1438725200/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "PIPEWELDER SKILLED"
-    }
-  },
-  {
     "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-PIPEWELDER-SEMI-SKILLED-Mis",
     "company": "Huntington Ingalls Industries (Newport News)",
     "portal_key": "careers.huntingtoningalls.com",
@@ -39900,27 +40736,6 @@
       "entry_level_friendly": false,
       "credentials_mentioned": [],
       "summary": "PIPEWELDER - SEMI SKILLED"
-    }
-  },
-  {
-    "uid": "careers.huntingtoningalls.com::https://careers.huntingtoningalls.com/job/Pascagoula-PIPEFITTER-SKILLED-Miss/143",
-    "company": "Huntington Ingalls Industries (Newport News)",
-    "portal_key": "careers.huntingtoningalls.com",
-    "ats": "Static",
-    "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-PIPEFITTER-SKILLED-Miss/143",
-    "title": "PIPEFITTER SKILLED",
-    "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PIPEFITTER-SKILLED-Miss/1438770400/",
-    "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
-    "status": "active",
-    "missing_streak": 1,
-    "tags": {
-      "is_relevant_maritime": true,
-      "department": "Other",
-      "entry_level_friendly": false,
-      "credentials_mentioned": [],
-      "summary": "PIPEFITTER SKILLED"
     }
   },
   {
@@ -39954,9 +40769,9 @@
     "location": "",
     "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-PAINTER-SKILLED-Miss/1411881600/",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 1,
+    "missing_streak": 0,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40082,7 +40897,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40103,7 +40918,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40227,9 +41042,9 @@
     "location": "",
     "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-ENGINEER-ELECTRICAL-4-Miss/1456526300/",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 1,
+    "missing_streak": 0,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40288,7 +41103,7 @@
     "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-ELECTRICIAN-%28A%29-MAINTEN",
     "title": "ELECTRICIAN (A) - MAINTENANCE",
     "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-ELECTRICIAN-%28A%29-MAINTENANCE-Miss/1433888700/",
+    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-ELECTRICIAN-%28A%29-MAINTENANCE-Miss/1438740000/",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
@@ -40334,7 +41149,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Marine/Offshore",
@@ -40349,9 +41164,9 @@
     "portal_key": "careers.huntingtoningalls.com",
     "ats": "Static",
     "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-",
-    "title": "2027 SUMMER COLLEGE INTERN - BUSINESS",
+    "title": "2027 SUMMER COLLEGE INTERN - SUPPLY CHAIN MANAGEMENT",
     "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-BUSINESS-Miss/1430057000/",
+    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-SUMMER-COLLEGE-INTERN-SUPPLY-CHAIN-MANAGEMENT-Miss/1430057300/",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
@@ -40370,9 +41185,9 @@
     "portal_key": "careers.huntingtoningalls.com",
     "ats": "Static",
     "req_id": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-",
-    "title": "2027 COLLEGE SUMMER INTERN - INFRASTRUCTURE & SUSTAINABILITY",
+    "title": "2027 COLLEGE SUMMER INTERN - COMMUNICATIONS",
     "location": "",
-    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-INFRASTRUCTURE-&-SUSTAINABILITY-Miss/1430056400/",
+    "apply_url": "https://careers.huntingtoningalls.com/job/Pascagoula-2027-COLLEGE-SUMMER-INTERN-COMMUNICATIONS-Miss/1430056000/",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
@@ -40773,9 +41588,9 @@
     "location": "",
     "apply_url": "https://careers.clevelandcliffs.com/who-we-are/#content",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 1,
+    "missing_streak": 0,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40794,9 +41609,9 @@
     "location": "",
     "apply_url": "https://careers.clevelandcliffs.com/who-we-are/#OurHistory",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 1,
+    "missing_streak": 0,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40815,9 +41630,9 @@
     "location": "",
     "apply_url": "https://careers.clevelandcliffs.com/who-we-are/#Locations",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 1,
+    "missing_streak": 0,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40836,9 +41651,9 @@
     "location": "",
     "apply_url": "https://careers.clevelandcliffs.com/who-we-are/#Benefits",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 1,
+    "missing_streak": 0,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -40857,9 +41672,9 @@
     "location": "",
     "apply_url": "https://careers.clevelandcliffs.com/who-we-are/",
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 1,
+    "missing_streak": 0,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
@@ -42496,7 +43311,7 @@
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-16",
     "status": "active",
-    "missing_streak": 0,
+    "missing_streak": 1,
     "tags": {
       "is_relevant_maritime": true,
       "department": "Other",
