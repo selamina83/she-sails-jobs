@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-16T20:09:51.516206+00:00",
+  "updated_at": "2026-12-17T17:04:11.984571+00:00",
   "collector_errors": [
+    {
+      "company": "Oregon State University",
+      "portal_key": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site",
+      "ats": "Workday",
+      "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site",
+      "error": "429 Client Error: Too Many Requests for url: https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/oregonstate/OSU_Careers_Site/jobs"
+    },
+    {
+      "company": "University of Hawai\u02bbi Marine Center",
+      "portal_key": "soest.hawaii.edu",
+      "ats": "Static",
+      "url": "https://www.soest.hawaii.edu/UHMC/Employment.php",
+      "error": "HTTPSConnectionPool(host='www.soest.hawaii.edu', port=443): Max retries exceeded with url: /UHMC/Employment.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.soest.hawaii.edu', port=443) a"
+    },
     {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
@@ -93,11 +107,25 @@
       "error": "520 Server Error: <none> for url: https://www.gdiving.com/about/employment/"
     },
     {
+      "company": "Gulf Stream Marine",
+      "portal_key": "careers.gulfstreammarine.com",
+      "ats": "Static",
+      "url": "https://careers.gulfstreammarine.com/gsm-careers-home/jobs?page=1&tags1=Gulf%20Stream%20Marine,%20INC&tags3=Houston",
+      "error": "HTTPSConnectionPool(host='careers.gulfstreammarine.com', port=443): Max retries exceeded with url: /gsm-careers-home/jobs?page=1&tags1=Gulf%20Stream%20Marine,%20INC&tags3=Houston (Caused by ConnectTim"
+    },
+    {
       "company": "LeBeouf Bros. Towing",
       "portal_key": "lebeouftowing.com",
       "ats": "Static",
       "url": "https://www.lebeouftowing.com/dry-dock-application/",
       "error": "403 Client Error: Forbidden for url: https://www.lebeouftowing.com/dry-dock-application/"
+    },
+    {
+      "company": "Logistec USA",
+      "portal_key": "careers.logistec.com",
+      "ats": "Static",
+      "url": "https://careers.logistec.com/logistec-careers-home/jobs?page=1&tags1=Logistec%20Corporation&tags4=Ontario",
+      "error": "HTTPSConnectionPool(host='careers.logistec.com', port=443): Max retries exceeded with url: /logistec-careers-home/jobs?page=1&tags1=Logistec%20Corporation&tags4=Ontario (Caused by ConnectTimeoutError("
     },
     {
       "company": "Los Angeles Maritime Institute (LAMI)",
@@ -126,13 +154,6 @@
       "ats": "Static",
       "url": "https://www.msc.usff.navy.mil/Organization/Employment/",
       "error": "403 Client Error: Forbidden for url: https://www.msc.usff.navy.mil/Organization/Employment/"
-    },
-    {
-      "company": "New York Waterway",
-      "portal_key": "nywaterway.com",
-      "ats": "Static",
-      "url": "https://www.nywaterway.com/Employment.aspx",
-      "error": "522 Server Error: <none> for url: https://www.nywaterway.com/Employment.aspx"
     },
     {
       "company": "Next Generation Logistics, LLC",
@@ -170,18 +191,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
     },
     {
-      "company": "Port of Charleston (SCSPA)",
-      "portal_key": "instagram.com",
+      "company": "Port of Jacksonville (JAXPORT)",
+      "portal_key": "jaxport.com",
       "ats": "Static",
-      "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fscports%2F&is_from_rle",
-      "error": "429 Client Error: Too Many Requests for url: https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fscports%2F&is_from_rle"
-    },
-    {
-      "company": "Port of Houston Authority",
-      "portal_key": "porthouston.wd5.myworkdayjobs.com/external_careers",
-      "ats": "Workday",
-      "url": "https://porthouston.wd5.myworkdayjobs.com/External_Careers",
-      "error": "429 Client Error: Too Many Requests for url: https://porthouston.wd5.myworkdayjobs.com/wday/cxs/porthouston/External_Careers/jobs"
+      "url": "https://www.jaxport.com/corporate/jobs/",
+      "error": "HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /corporate/jobs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7e6a56cf9e"
     },
     {
       "company": "Port of Long Beach (POLB)",
@@ -196,13 +210,6 @@
       "ats": "Workday",
       "url": "https://allianceground.wd1.myworkdayjobs.com/en-US/AGI_Careers/?locations=952e72fd3c1110021df4c1cfd6cb0000",
       "error": "429 Client Error: Too Many Requests for url: https://allianceground.wd1.myworkdayjobs.com/wday/cxs/allianceground//jobs"
-    },
-    {
-      "company": "Reinauer Transportation",
-      "portal_key": "reinauer.com",
-      "ats": "Static",
-      "url": "https://www.reinauer.com/?tabindex=5&tabid=13",
-      "error": "HTTPSConnectionPool(host='www.reinauer.com', port=443): Max retries exceeded with url: /?tabindex=5&tabid=13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.reinauer.com', port=443) at 0x74b"
     },
     {
       "company": "River Salvage Company",
@@ -240,18 +247,32 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
-      "company": "US Ocean LLC",
-      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
-      "ats": "Workday",
-      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
-      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
-    },
-    {
       "company": "Crowley",
       "portal_key": "crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl",
       "ats": "Taleo",
       "url": "https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331",
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331\nCall log:\n  - navigating to \"https://crowley.taleo.ne"
+    },
+    {
+      "company": "Kirby Corporation",
+      "portal_key": "enginesystems-kirbycorp.icims.com/jobs/intro",
+      "ats": "iCIMS",
+      "url": "https://enginesystems-kirbycorp.icims.com/jobs/intro?hashed=-435714625&mobile=false&width=2026&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
+      "error": "Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://enginesystems-kirbycorp.icims.com/jobs/intro?hashed=-435714625&mobile=false&width=2026&height=500&bga=true&needsRedirect=false"
+    },
+    {
+      "company": "Centerline Logistics",
+      "portal_key": "jobs-centerlinelogistics.icims.com/jobs/search",
+      "ats": "iCIMS",
+      "url": "https://jobs-centerlinelogistics.icims.com/jobs/search?hashed=-435774110",
+      "error": "Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs-centerlinelogistics.icims.com/jobs/search?hashed=-435774110\", waiting until \"domcontentloaded\"\n"
+    },
+    {
+      "company": "Posillico Inc.",
+      "portal_key": "careers-posillicoinc.icims.com/jobs/intro",
+      "ats": "iCIMS",
+      "url": "https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan1offset=0&jun1offset=0",
+      "error": "Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=tru"
     },
     {
       "company": "Young Brothers (Saltchuk)",
@@ -261,7 +282,7 @@
       "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
     }
   ],
-  "total_active_jobs": 2060,
-  "new_jobs_tagged": 537,
-  "retagged_jobs": 537
+  "total_active_jobs": 2294,
+  "new_jobs_tagged": 447,
+  "retagged_jobs": 447
 }
