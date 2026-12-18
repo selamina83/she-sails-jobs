@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:04:11.984571+00:00",
+  "updated_at": "2026-12-18T16:38:09.357134+00:00",
   "collector_errors": [
     {
       "company": "Oregon State University",
@@ -9,18 +9,18 @@
       "error": "429 Client Error: Too Many Requests for url: https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/oregonstate/OSU_Careers_Site/jobs"
     },
     {
-      "company": "University of Hawai\u02bbi Marine Center",
-      "portal_key": "soest.hawaii.edu",
-      "ats": "Static",
-      "url": "https://www.soest.hawaii.edu/UHMC/Employment.php",
-      "error": "HTTPSConnectionPool(host='www.soest.hawaii.edu', port=443): Max retries exceeded with url: /UHMC/Employment.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.soest.hawaii.edu', port=443) a"
-    },
-    {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
       "ats": "Static",
       "url": "https://www.seafarers.org/training-and-careers/jobs/overview/?__cf_chl_rt_tk=ClZaZIFRfUNS-GdhgK6G2dRmBZAoVvbSwnTn-ZjHllmmdY0CDu4YHm4wsYtosdpKO02ftJv37FRamXKVJ7lK4ZFlQCzPBZDZJN0JYHVHd6EZlmyy8QlNv3xv9MsMuE9gO5IIMdqKKw7gs_I0yYUWrhBnFBYyX57ZpaAE",
       "error": "403 Client Error: Forbidden for url: https://www.seafarers.org/training-and-careers/jobs/overview/?__cf_chl_rt_tk=ClZaZIFRfUNS-GdhgK6G2dRmBZAoVvbSwnTn-ZjHllmmdY0CDu4YHm4wsYtosdpKO02ftJv37FRamXKVJ7lK4Z"
+    },
+    {
+      "company": "Massachusetts Maritime Job Shopper",
+      "portal_key": "maritime.edu",
+      "ats": "Static",
+      "url": "https://www.maritime.edu/landing-apply",
+      "error": "504 Server Error: Target not responding for url: https://www.maritime.edu/landing-apply"
     },
     {
       "company": "APM Terminals",
@@ -114,6 +114,13 @@
       "error": "HTTPSConnectionPool(host='careers.gulfstreammarine.com', port=443): Max retries exceeded with url: /gsm-careers-home/jobs?page=1&tags1=Gulf%20Stream%20Marine,%20INC&tags3=Houston (Caused by ConnectTim"
     },
     {
+      "company": "Harbor Breeze Cruises",
+      "portal_key": "ats.rippling.com",
+      "ats": "Static",
+      "url": "https://ats.rippling.com/harbor-breeze-corp/jobs",
+      "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
+    },
+    {
       "company": "LeBeouf Bros. Towing",
       "portal_key": "lebeouftowing.com",
       "ats": "Static",
@@ -191,11 +198,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
     },
     {
-      "company": "Port of Jacksonville (JAXPORT)",
-      "portal_key": "jaxport.com",
-      "ats": "Static",
-      "url": "https://www.jaxport.com/corporate/jobs/",
-      "error": "HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /corporate/jobs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7e6a56cf9e"
+      "company": "Port of Houston Authority",
+      "portal_key": "porthouston.wd5.myworkdayjobs.com/external_careers",
+      "ats": "Workday",
+      "url": "https://porthouston.wd5.myworkdayjobs.com/External_Careers",
+      "error": "429 Client Error: Too Many Requests for url: https://porthouston.wd5.myworkdayjobs.com/wday/cxs/porthouston/External_Careers/jobs"
     },
     {
       "company": "Port of Long Beach (POLB)",
@@ -247,42 +254,21 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
+      "company": "Western Towboat Company",
+      "portal_key": "westerntowboat.com",
+      "ats": "Static",
+      "url": "https://www.westerntowboat.com/employment.html",
+      "error": "HTTPSConnectionPool(host='www.westerntowboat.com', port=443): Max retries exceeded with url: /employment.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westerntowboat.com', port=443) a"
+    },
+    {
       "company": "Crowley",
       "portal_key": "crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl",
       "ats": "Taleo",
       "url": "https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331",
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331\nCall log:\n  - navigating to \"https://crowley.taleo.ne"
-    },
-    {
-      "company": "Kirby Corporation",
-      "portal_key": "enginesystems-kirbycorp.icims.com/jobs/intro",
-      "ats": "iCIMS",
-      "url": "https://enginesystems-kirbycorp.icims.com/jobs/intro?hashed=-435714625&mobile=false&width=2026&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
-      "error": "Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://enginesystems-kirbycorp.icims.com/jobs/intro?hashed=-435714625&mobile=false&width=2026&height=500&bga=true&needsRedirect=false"
-    },
-    {
-      "company": "Centerline Logistics",
-      "portal_key": "jobs-centerlinelogistics.icims.com/jobs/search",
-      "ats": "iCIMS",
-      "url": "https://jobs-centerlinelogistics.icims.com/jobs/search?hashed=-435774110",
-      "error": "Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://jobs-centerlinelogistics.icims.com/jobs/search?hashed=-435774110\", waiting until \"domcontentloaded\"\n"
-    },
-    {
-      "company": "Posillico Inc.",
-      "portal_key": "careers-posillicoinc.icims.com/jobs/intro",
-      "ats": "iCIMS",
-      "url": "https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan1offset=0&jun1offset=0",
-      "error": "Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=tru"
-    },
-    {
-      "company": "Young Brothers (Saltchuk)",
-      "portal_key": "recruiting.adp.com/srccar/public/isilogin.guid",
-      "ats": "ADP",
-      "url": "https://recruiting.adp.com/srccar/public/isilogin.guid?GUID=&METHOD=GET&REALMOID=06-5f6b178c-b011-1022-a4bf-8500b9840000&SMAGENTNAME=-SM-BHacJqh%2BH3Frwvh7PHr4Kl3l8lokKvPKkIxR0Dcc%2FqKGo6Czfp5LI0TksG1mrkeK&SMAUTHREASON=0&TYPE=33554433&__tx_annotation=false&c=2148913&d=InternalCareerSite#",
-      "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
     }
   ],
-  "total_active_jobs": 2294,
-  "new_jobs_tagged": 447,
-  "retagged_jobs": 447
+  "total_active_jobs": 2408,
+  "new_jobs_tagged": 221,
+  "retagged_jobs": 221
 }
