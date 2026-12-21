@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-20T15:57:10.741054+00:00",
+  "updated_at": "2026-12-21T20:03:51.413797+00:00",
   "collector_errors": [
-    {
-      "company": "Fairwater",
-      "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
-      "ats": "Workday",
-      "url": "https://fairwater.wd503.myworkdayjobs.com/Fairwater",
-      "error": "429 Client Error: Too Many Requests for url: https://fairwater.wd503.myworkdayjobs.com/wday/cxs/fairwater/Fairwater/jobs"
-    },
-    {
-      "company": "Oregon State University",
-      "portal_key": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site",
-      "ats": "Workday",
-      "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site",
-      "error": "429 Client Error: Too Many Requests for url: https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/oregonstate/OSU_Careers_Site/jobs"
-    },
     {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
@@ -30,6 +16,27 @@
       "error": "HTTPSConnectionPool(host='www.apmterminals.com', port=443): Read timed out. (read timeout=20)"
     },
     {
+      "company": "Canal Barge Company",
+      "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
+      "ats": "Workday",
+      "url": "https://canalbarge.wd5.myworkdayjobs.com/CBC",
+      "error": "429 Client Error: Too Many Requests for url: https://canalbarge.wd5.myworkdayjobs.com/wday/cxs/canalbarge/CBC/jobs"
+    },
+    {
+      "company": "Charleston Harbor Tours",
+      "portal_key": "charlestonharbortours.com",
+      "ats": "Static",
+      "url": "https://www.charlestonharbortours.com/",
+      "error": "520 Server Error: <none> for url: https://www.charlestonharbortours.com/"
+    },
+    {
+      "company": "Classic Harbor Line",
+      "portal_key": "classicharborline.com",
+      "ats": "Static",
+      "url": "https://www.classicharborline.com/",
+      "error": "520 Server Error: <none> for url: https://www.classicharborline.com/"
+    },
+    {
       "company": "Consolidated Grain & Barge (CGB)",
       "portal_key": "cgb.wd5.myworkdayjobs.com/en-us/cgb_careers/introduceyourself",
       "ats": "Workday",
@@ -42,6 +49,13 @@
       "ats": "Static",
       "url": "https://portdetroit.com/?page_id=61",
       "error": "404 Client Error: Not Found for url: https://portdetroit.com/?page_id=61"
+    },
+    {
+      "company": "Diamond Jack's River Tours",
+      "portal_key": "diamondjack.com",
+      "ats": "Static",
+      "url": "https://diamondjack.com/jobs.php",
+      "error": "502 Server Error: Bad Gateway for url: https://diamondjack.com/jobs.php"
     },
     {
       "company": "Durocher Marine (Kokosing)",
@@ -62,7 +76,7 @@
       "portal_key": "fugro.wd3.myworkdayjobs.com/en-us/careers/login",
       "ats": "Workday",
       "url": "https://fugro.wd3.myworkdayjobs.com/en-US/Careers/login?redirect=%2Fen-US%2FCareers%2FjobAlerts",
-      "error": "404 Client Error: Not Found for url: https://fugro.wd3.myworkdayjobs.com/wday/cxs/fugro/login/jobs"
+      "error": "429 Client Error: Too Many Requests for url: https://fugro.wd3.myworkdayjobs.com/wday/cxs/fugro/login/jobs"
     },
     {
       "company": "Glacier Fish Company",
@@ -70,6 +84,20 @@
       "ats": "Static",
       "url": "https://glacierfishcareers.multiscreensite.com/",
       "error": "403 Client Error: Forbidden for url: https://glacierfishcareers.multiscreensite.com/"
+    },
+    {
+      "company": "Global Diving & Salvage",
+      "portal_key": "gdiving.com",
+      "ats": "Static",
+      "url": "https://www.gdiving.com/about/employment/",
+      "error": "520 Server Error: <none> for url: https://www.gdiving.com/about/employment/"
+    },
+    {
+      "company": "Great Lakes Dock & Materials",
+      "portal_key": "greatlakesdock.com",
+      "ats": "Static",
+      "url": "https://greatlakesdock.com/employment/",
+      "error": "HTTPSConnectionPool(host='greatlakesdock.com', port=443): Max retries exceeded with url: /employment/ (Caused by NewConnectionError(\"HTTPSConnection(host='greatlakesdock.com', port=443): Failed to est"
     },
     {
       "company": "Gulf Stream Marine",
@@ -86,11 +114,25 @@
       "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
     },
     {
+      "company": "Lake Champlain Transportation",
+      "portal_key": "ferries.com",
+      "ats": "Static",
+      "url": "https://ferries.com/about/careers/",
+      "error": "HTTPSConnectionPool(host='ferries.com', port=443): Max retries exceeded with url: /about/careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ferries.com', port=443) at 0x7fbb2a64a0d0>, 'Con"
+    },
+    {
       "company": "Logistec USA",
       "portal_key": "careers.logistec.com",
       "ats": "Static",
       "url": "https://careers.logistec.com/logistec-careers-home/jobs?page=1&tags1=Logistec%20Corporation&tags4=Ontario",
       "error": "HTTPSConnectionPool(host='careers.logistec.com', port=443): Max retries exceeded with url: /logistec-careers-home/jobs?page=1&tags1=Logistec%20Corporation&tags4=Ontario (Caused by ConnectTimeoutError("
+    },
+    {
+      "company": "Los Angeles Maritime Institute (LAMI)",
+      "portal_key": "lamitopsail.org",
+      "ats": "Static",
+      "url": "https://lamitopsail.org/career/",
+      "error": "502 Server Error: Bad Gateway for url: https://lamitopsail.org/career/"
     },
     {
       "company": "Louisiana International Marine (LIM)",
@@ -100,11 +142,11 @@
       "error": "404 Client Error: Not Found for url: https://www.louisianainternational.com/?page_id=76"
     },
     {
-      "company": "Lydia Ann Channel Fleet",
-      "portal_key": "lacfleet.com",
+      "company": "Mercy Ships",
+      "portal_key": "mercyships.org",
       "ats": "Static",
-      "url": "https://www.lacfleet.com/",
-      "error": "HTTPSConnectionPool(host='www.lacfleet.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lacfleet.com', port=443) at 0x7f687c55f6d0>, 'Connect"
+      "url": "https://www.mercyships.org/get-involved/volunteer/",
+      "error": "520 Server Error: <none> for url: https://www.mercyships.org/get-involved/volunteer/"
     },
     {
       "company": "Military Sealift Command (MSC)",
@@ -142,13 +184,6 @@
       "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j"
     },
     {
-      "company": "Polar Tankers (ConocoPhillips)",
-      "portal_key": "conocophillips.wd1.myworkdayjobs.com/external",
-      "ats": "Workday",
-      "url": "https://conocophillips.wd1.myworkdayjobs.com/External/",
-      "error": "429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
-    },
-    {
       "company": "Port of Houston Authority",
       "portal_key": "porthouston.wd5.myworkdayjobs.com/external_careers",
       "ats": "Workday",
@@ -177,13 +212,6 @@
       "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
-      "company": "Rukert Terminals",
-      "portal_key": "rukert.com",
-      "ats": "Static",
-      "url": "https://rukert.com/",
-      "error": "403 Client Error: Forbidden for url: https://rukert.com/"
-    },
-    {
       "company": "Salmon Bay Barge Line",
       "portal_key": "sbaybarge.com",
       "ats": "Static",
@@ -198,11 +226,11 @@
       "error": "HTTPSConnectionPool(host='www.settooncapital.com', port=443): Max retries exceeded with url: /portfolio/settoon-towing (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.settooncapital.com', po"
     },
     {
-      "company": "Smith Marine Towing",
-      "portal_key": "smithmarinetowing.com",
+      "company": "Smith Island Cruises",
+      "portal_key": "smithislandcruises.com",
       "ats": "Static",
-      "url": "https://smithmarinetowing.com/careers/",
-      "error": "HTTPSConnectionPool(host='smithmarinetowing.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='smithmarinetowing.com', port=443) at 0x7f687"
+      "url": "https://smithislandcruises.com/",
+      "error": "403 Client Error: Forbidden for url: https://smithislandcruises.com/"
     },
     {
       "company": "Transocean",
@@ -219,21 +247,42 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
-      "company": "US Ocean LLC",
-      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
-      "ats": "Workday",
-      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
-      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
-    },
-    {
       "company": "Crowley",
       "portal_key": "crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl",
       "ats": "Taleo",
       "url": "https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331",
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://crowley.taleo.net/careersection/cmc+-+terminal2fseagoing/jobsearch.ftl?lang=en&portal=12100100331\nCall log:\n  - navigating to \"https://crowley.taleo.ne"
+    },
+    {
+      "company": "Kirby Corporation",
+      "portal_key": "enginesystems-kirbycorp.icims.com/jobs/intro",
+      "ats": "iCIMS",
+      "url": "https://enginesystems-kirbycorp.icims.com/jobs/intro?hashed=-435714625&mobile=false&width=2026&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
+      "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://enginesystems-kirbycorp.icims.com/jobs/intro?hashed=-435714625&mobile=false&width=2026&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offs"
+    },
+    {
+      "company": "Woods Hole / WHOI",
+      "portal_key": "marinecrewcareers-whoi.icims.com/jobs/search",
+      "ats": "iCIMS",
+      "url": "https://marinecrewcareers-whoi.icims.com/jobs/search?hashed=-626005100&mobile=false&width=1100&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240",
+      "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://marinecrewcareers-whoi.icims.com/jobs/search?hashed=-626005100&mobile=false&width=1100&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offs"
+    },
+    {
+      "company": "Centerline Logistics",
+      "portal_key": "jobs-centerlinelogistics.icims.com/jobs/search",
+      "ats": "iCIMS",
+      "url": "https://jobs-centerlinelogistics.icims.com/jobs/search?hashed=-435774110",
+      "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs-centerlinelogistics.icims.com/jobs/search?hashed=-435774110\nCall log:\n  - navigating to \"https://jobs-centerlinelogistics.icims.com/jobs/search?ha"
+    },
+    {
+      "company": "Posillico Inc.",
+      "portal_key": "careers-posillicoinc.icims.com/jobs/intro",
+      "ats": "iCIMS",
+      "url": "https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan1offset=0&jun1offset=0",
+      "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan"
     }
   ],
-  "total_active_jobs": 2386,
-  "new_jobs_tagged": 91,
-  "retagged_jobs": 91
+  "total_active_jobs": 2393,
+  "new_jobs_tagged": 109,
+  "retagged_jobs": 109
 }
