@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:03:51.413797+00:00",
+  "updated_at": "2026-12-22T17:51:04.355127+00:00",
   "collector_errors": [
     {
       "company": "Seafarers International Union (SIU)",
@@ -93,13 +93,6 @@
       "error": "520 Server Error: <none> for url: https://www.gdiving.com/about/employment/"
     },
     {
-      "company": "Great Lakes Dock & Materials",
-      "portal_key": "greatlakesdock.com",
-      "ats": "Static",
-      "url": "https://greatlakesdock.com/employment/",
-      "error": "HTTPSConnectionPool(host='greatlakesdock.com', port=443): Max retries exceeded with url: /employment/ (Caused by NewConnectionError(\"HTTPSConnection(host='greatlakesdock.com', port=443): Failed to est"
-    },
-    {
       "company": "Gulf Stream Marine",
       "portal_key": "careers.gulfstreammarine.com",
       "ats": "Static",
@@ -114,11 +107,11 @@
       "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
     },
     {
-      "company": "Lake Champlain Transportation",
-      "portal_key": "ferries.com",
+      "company": "King County Water Taxi",
+      "portal_key": "kingcounty.gov",
       "ats": "Static",
-      "url": "https://ferries.com/about/careers/",
-      "error": "HTTPSConnectionPool(host='ferries.com', port=443): Max retries exceeded with url: /about/careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='ferries.com', port=443) at 0x7fbb2a64a0d0>, 'Con"
+      "url": "https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "company": "Logistec USA",
@@ -184,6 +177,13 @@
       "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j"
     },
     {
+      "company": "Polar Tankers (ConocoPhillips)",
+      "portal_key": "conocophillips.wd1.myworkdayjobs.com/external",
+      "ats": "Workday",
+      "url": "https://conocophillips.wd1.myworkdayjobs.com/External/",
+      "error": "429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
+    },
+    {
       "company": "Port of Houston Authority",
       "portal_key": "porthouston.wd5.myworkdayjobs.com/external_careers",
       "ats": "Workday",
@@ -226,6 +226,13 @@
       "error": "HTTPSConnectionPool(host='www.settooncapital.com', port=443): Max retries exceeded with url: /portfolio/settoon-towing (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.settooncapital.com', po"
     },
     {
+      "company": "Silver Ships Inc.",
+      "portal_key": "silverships.com",
+      "ats": "Static",
+      "url": "https://www.silverships.com/careers/",
+      "error": "403 Client Error: Forbidden for url: https://www.silverships.com/careers/"
+    },
+    {
       "company": "Smith Island Cruises",
       "portal_key": "smithislandcruises.com",
       "ats": "Static",
@@ -245,6 +252,13 @@
       "ats": "Static",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form",
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
+    },
+    {
+      "company": "US Ocean LLC",
+      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
+      "ats": "Workday",
+      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
+      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
     },
     {
       "company": "Crowley",
@@ -280,9 +294,16 @@
       "ats": "iCIMS",
       "url": "https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan1offset=0&jun1offset=0",
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan"
+    },
+    {
+      "company": "Young Brothers (Saltchuk)",
+      "portal_key": "recruiting.adp.com/srccar/public/isilogin.guid",
+      "ats": "ADP",
+      "url": "https://recruiting.adp.com/srccar/public/isilogin.guid?GUID=&METHOD=GET&REALMOID=06-5f6b178c-b011-1022-a4bf-8500b9840000&SMAGENTNAME=-SM-BHacJqh%2BH3Frwvh7PHr4Kl3l8lokKvPKkIxR0Dcc%2FqKGo6Czfp5LI0TksG1mrkeK&SMAUTHREASON=0&TYPE=33554433&__tx_annotation=false&c=2148913&d=InternalCareerSite#",
+      "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
     }
   ],
-  "total_active_jobs": 2393,
-  "new_jobs_tagged": 109,
-  "retagged_jobs": 109
+  "total_active_jobs": 2400,
+  "new_jobs_tagged": 80,
+  "retagged_jobs": 80
 }
