@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-22T17:51:04.355127+00:00",
+  "updated_at": "2026-12-23T17:44:26.114695+00:00",
   "collector_errors": [
+    {
+      "company": "University of Hawai\u02bbi Marine Center",
+      "portal_key": "soest.hawaii.edu",
+      "ats": "Static",
+      "url": "https://www.soest.hawaii.edu/UHMC/Employment.php",
+      "error": "HTTPSConnectionPool(host='www.soest.hawaii.edu', port=443): Max retries exceeded with url: /UHMC/Employment.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.soest.hawaii.edu', port=443) a"
+    },
     {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
@@ -65,6 +72,13 @@
       "error": "429 Client Error: Too Many Requests for url: https://kokosing.wd5.myworkdayjobs.com/wday/cxs/kokosing/Kokosing_External_Career_Site/jobs"
     },
     {
+      "company": "Elevating Boats LLC (EBI)",
+      "portal_key": "ebi-inc.com",
+      "ats": "Static",
+      "url": "https://www.ebi-inc.com/careers/#submit",
+      "error": "HTTPSConnectionPool(host='www.ebi-inc.com', port=443): Max retries exceeded with url: /careers/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.ebi-inc.com', port=443): Failed to establish a "
+    },
+    {
       "company": "Ergon Marine & Industrial Supply",
       "portal_key": "ergonmarine.com",
       "ats": "Static",
@@ -105,13 +119,6 @@
       "ats": "Static",
       "url": "https://ats.rippling.com/harbor-breeze-corp/jobs",
       "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
-    },
-    {
-      "company": "King County Water Taxi",
-      "portal_key": "kingcounty.gov",
-      "ats": "Static",
-      "url": "https://kingcounty.gov/en/dept/dhr/about-king-county/jobs-benefits/find-a-job",
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "company": "Logistec USA",
@@ -163,6 +170,13 @@
       "error": "429 Client Error: Too Many Requests for url: https://noblecorp.wd1.myworkdayjobs.com/wday/cxs/noblecorp/jobs/jobs"
     },
     {
+      "company": "Ocean Institute",
+      "portal_key": "oceaninstitute.org",
+      "ats": "Static",
+      "url": "https://oceaninstitute.org/careers-and-values/",
+      "error": "403 Client Error: Forbidden for url: https://oceaninstitute.org/careers-and-values/"
+    },
+    {
       "company": "Peeples Industries",
       "portal_key": "peeplesind.com",
       "ats": "Static",
@@ -189,6 +203,13 @@
       "ats": "Workday",
       "url": "https://porthouston.wd5.myworkdayjobs.com/External_Careers",
       "error": "429 Client Error: Too Many Requests for url: https://porthouston.wd5.myworkdayjobs.com/wday/cxs/porthouston/External_Careers/jobs"
+    },
+    {
+      "company": "Port of Jacksonville (JAXPORT)",
+      "portal_key": "jaxport.com",
+      "ats": "Static",
+      "url": "https://www.jaxport.com/corporate/jobs/",
+      "error": "HTTPSConnectionPool(host='www.jaxport.com', port=443): Max retries exceeded with url: /corporate/jobs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.jaxport.com', port=443) at 0x7f62e05851"
     },
     {
       "company": "Port of Long Beach (POLB)",
@@ -226,13 +247,6 @@
       "error": "HTTPSConnectionPool(host='www.settooncapital.com', port=443): Max retries exceeded with url: /portfolio/settoon-towing (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.settooncapital.com', po"
     },
     {
-      "company": "Silver Ships Inc.",
-      "portal_key": "silverships.com",
-      "ats": "Static",
-      "url": "https://www.silverships.com/careers/",
-      "error": "403 Client Error: Forbidden for url: https://www.silverships.com/careers/"
-    },
-    {
       "company": "Smith Island Cruises",
       "portal_key": "smithislandcruises.com",
       "ats": "Static",
@@ -240,25 +254,11 @@
       "error": "403 Client Error: Forbidden for url: https://smithislandcruises.com/"
     },
     {
-      "company": "Transocean",
-      "portal_key": "deepwater.wd1.myworkdayjobs.com/globalexternalcareersite",
-      "ats": "Workday",
-      "url": "https://deepwater.wd1.myworkdayjobs.com/GlobalExternalCareerSite?CF_LRV_Job_Category_from_Job_Req_Extended=63829baa400910d8060bd3c6a57737b3",
-      "error": "429 Client Error: Too Many Requests for url: https://deepwater.wd1.myworkdayjobs.com/wday/cxs/deepwater/GlobalExternalCareerSite/jobs"
-    },
-    {
       "company": "Uncle Sam Boat Tours",
       "portal_key": "docs.google.com",
       "ats": "Static",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form",
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
-    },
-    {
-      "company": "US Ocean LLC",
-      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
-      "ats": "Workday",
-      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
-      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
     },
     {
       "company": "Crowley",
@@ -294,16 +294,9 @@
       "ats": "iCIMS",
       "url": "https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan1offset=0&jun1offset=0",
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan"
-    },
-    {
-      "company": "Young Brothers (Saltchuk)",
-      "portal_key": "recruiting.adp.com/srccar/public/isilogin.guid",
-      "ats": "ADP",
-      "url": "https://recruiting.adp.com/srccar/public/isilogin.guid?GUID=&METHOD=GET&REALMOID=06-5f6b178c-b011-1022-a4bf-8500b9840000&SMAGENTNAME=-SM-BHacJqh%2BH3Frwvh7PHr4Kl3l8lokKvPKkIxR0Dcc%2FqKGo6Czfp5LI0TksG1mrkeK&SMAUTHREASON=0&TYPE=33554433&__tx_annotation=false&c=2148913&d=InternalCareerSite#",
-      "error": "Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation"
     }
   ],
-  "total_active_jobs": 2400,
-  "new_jobs_tagged": 80,
-  "retagged_jobs": 80
+  "total_active_jobs": 2420,
+  "new_jobs_tagged": 99,
+  "retagged_jobs": 99
 }
