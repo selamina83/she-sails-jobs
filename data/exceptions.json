@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:33:23.903164+00:00",
+  "updated_at": "2026-12-25T17:29:49.939412+00:00",
   "collector_errors": [
     {
       "company": "Oregon State University",
@@ -79,6 +79,13 @@
       "error": "403 Client Error: Forbidden for url: https://www.cohoferry.com/careers"
     },
     {
+      "company": "Breaux's Bay Craft",
+      "portal_key": "breauxsbaycraft.com",
+      "ats": "Static",
+      "url": "https://www.breauxsbaycraft.com/",
+      "error": "500 Server Error: Internal Server Error for url: https://www.breauxsbaycraft.com/"
+    },
+    {
       "company": "Bruce S. Rosenblatt & Associates (BSR)",
       "portal_key": "brosenblatt.com",
       "ats": "Static",
@@ -100,11 +107,25 @@
       "error": "403 Client Error: Forbidden for url: https://www.centralmarinelogistics.com/careers/"
     },
     {
+      "company": "Charleston Harbor Tours",
+      "portal_key": "charlestonharbortours.com",
+      "ats": "Static",
+      "url": "https://www.charlestonharbortours.com/",
+      "error": "520 Server Error: <none> for url: https://www.charlestonharbortours.com/"
+    },
+    {
       "company": "Charleston Water Taxi",
       "portal_key": "charlestonwatertaxi.com",
       "ats": "Static",
       "url": "https://charlestonwatertaxi.com/",
       "error": "403 Client Error: Forbidden for url: https://charlestonwatertaxi.com/"
+    },
+    {
+      "company": "Classic Harbor Line",
+      "portal_key": "classicharborline.com",
+      "ats": "Static",
+      "url": "https://www.classicharborline.com/",
+      "error": "520 Server Error: <none> for url: https://www.classicharborline.com/"
     },
     {
       "company": "Consolidated Grain & Barge (CGB)",
@@ -114,6 +135,13 @@
       "error": "429 Client Error: Too Many Requests for url: https://cgb.wd5.myworkdayjobs.com/wday/cxs/cgb/introduceYourself/jobs"
     },
     {
+      "company": "Cotton Crews",
+      "portal_key": "cottoncrews.com",
+      "ats": "Static",
+      "url": "https://www.cottoncrews.com/yacht-crew-jobs/",
+      "error": "HTTPSConnectionPool(host='www.cottoncrews.com', port=443): Max retries exceeded with url: /yacht-crew-jobs/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cottoncrews.com', port=443) at 0x7"
+    },
+    {
       "company": "Dann Ocean Towing",
       "portal_key": "dannoceantowing.com",
       "ats": "Static",
@@ -121,11 +149,25 @@
       "error": "403 Client Error: Forbidden for url: https://www.dannoceantowing.com/careers/"
     },
     {
+      "company": "Dean Marine & Excavating",
+      "portal_key": "deanmarine.net",
+      "ats": "Static",
+      "url": "https://deanmarine.net/employment/",
+      "error": "HTTPSConnectionPool(host='deanmarine.net', port=443): Max retries exceeded with url: /employment/ (Caused by NewConnectionError(\"HTTPSConnection(host='deanmarine.net', port=443): Failed to establish a"
+    },
+    {
       "company": "Detroit/Wayne County Port Authority",
       "portal_key": "portdetroit.com",
       "ats": "Static",
       "url": "https://portdetroit.com/?page_id=61",
       "error": "404 Client Error: Not Found for url: https://portdetroit.com/?page_id=61"
+    },
+    {
+      "company": "Diamond Jack's River Tours",
+      "portal_key": "diamondjack.com",
+      "ats": "Static",
+      "url": "https://diamondjack.com/jobs.php",
+      "error": "502 Server Error: Bad Gateway for url: https://diamondjack.com/jobs.php"
     },
     {
       "company": "Dockside Machine & Ship Repair",
@@ -191,6 +233,20 @@
       "error": "403 Client Error: Forbidden for url: https://glacierfishcareers.multiscreensite.com/"
     },
     {
+      "company": "Global Diving & Salvage",
+      "portal_key": "gdiving.com",
+      "ats": "Static",
+      "url": "https://www.gdiving.com/about/employment/",
+      "error": "520 Server Error: <none> for url: https://www.gdiving.com/about/employment/"
+    },
+    {
+      "company": "Gulf Stevedoring Services",
+      "portal_key": "gulfsteve.com",
+      "ats": "Static",
+      "url": "https://gulfsteve.com/",
+      "error": "HTTPSConnectionPool(host='gulfsteve.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='gulfsteve.com', port=443) at 0x7f35fd8ca350>, 'Connection to"
+    },
+    {
       "company": "Gulf Stream Marine",
       "portal_key": "careers.gulfstreammarine.com",
       "ats": "Static",
@@ -203,6 +259,13 @@
       "ats": "Static",
       "url": "https://ats.rippling.com/harbor-breeze-corp/jobs",
       "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
+    },
+    {
+      "company": "Harbor Docking & Towing",
+      "portal_key": "harbordocking.com",
+      "ats": "Static",
+      "url": "https://harbordocking.com/careers/",
+      "error": "HTTPSConnectionPool(host='harbordocking.com', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='harbordocking.com', port=443) at 0x7f35fdc7fad0>"
     },
     {
       "company": "Harcon Corporation",
@@ -247,13 +310,6 @@
       "error": "403 Client Error: Forbidden for url: https://jtmarineinc.com/"
     },
     {
-      "company": "Lake George Steamboat Company",
-      "portal_key": "lakegeorgesteamboat.com",
-      "ats": "Static",
-      "url": "https://lakegeorgesteamboat.com/employment-application/",
-      "error": "403 Client Error: Forbidden for url: https://lakegeorgesteamboat.com/employment-application/"
-    },
-    {
       "company": "Laredo Offshore Services",
       "portal_key": "offshore.laredogroup.org",
       "ats": "Static",
@@ -268,11 +324,18 @@
       "error": "HTTPSConnectionPool(host='careers.logistec.com', port=443): Max retries exceeded with url: /logistec-careers-home/jobs?page=1&tags1=Logistec%20Corporation&tags4=Ontario (Caused by ConnectTimeoutError("
     },
     {
+      "company": "Los Angeles Maritime Institute (LAMI)",
+      "portal_key": "lamitopsail.org",
+      "ats": "Static",
+      "url": "https://lamitopsail.org/career/",
+      "error": "502 Server Error: Bad Gateway for url: https://lamitopsail.org/career/"
+    },
+    {
       "company": "Louisiana International Marine (LIM)",
       "portal_key": "louisianainternational.com",
       "ats": "Static",
       "url": "https://www.louisianainternational.com/?page_id=76",
-      "error": "404 Client Error: Not Found for url: https://www.louisianainternational.com/?page_id=76"
+      "error": "HTTPSConnectionPool(host='www.louisianainternational.com', port=443): Max retries exceeded with url: /?page_id=76 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.louisianainternational.com',"
     },
     {
       "company": "Luhr Crosby LLC",
@@ -286,7 +349,7 @@
       "portal_key": "lacfleet.com",
       "ats": "Static",
       "url": "https://www.lacfleet.com/",
-      "error": "HTTPSConnectionPool(host='www.lacfleet.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lacfleet.com', port=443) at 0x7f9087f8b490>, 'Connect"
+      "error": "HTTPSConnectionPool(host='www.lacfleet.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lacfleet.com', port=443) at 0x7f35fe1cff10>, 'Connect"
     },
     {
       "company": "Maher Terminals",
@@ -294,6 +357,13 @@
       "ats": "Static",
       "url": "https://www.maherterminals.com/careers/#collapse0",
       "error": "403 Client Error: Forbidden for url: https://www.maherterminals.com/careers/#collapse0"
+    },
+    {
+      "company": "Marine Spill Response Corporation",
+      "portal_key": "msrc.org",
+      "ats": "Static",
+      "url": "https://www.msrc.org/careers/open-positions",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "company": "McDonough Marine Service",
@@ -310,6 +380,13 @@
       "error": "403 Client Error: Forbidden for url: http://www.mcmmarine.com/"
     },
     {
+      "company": "Mercy Ships",
+      "portal_key": "mercyships.org",
+      "ats": "Static",
+      "url": "https://www.mercyships.org/get-involved/volunteer/",
+      "error": "520 Server Error: <none> for url: https://www.mercyships.org/get-involved/volunteer/"
+    },
+    {
       "company": "Mike Hooks LLC",
       "portal_key": "mikehooks.com",
       "ats": "Static",
@@ -322,6 +399,13 @@
       "ats": "Static",
       "url": "https://www.msc.usff.navy.mil/Organization/Employment/",
       "error": "403 Client Error: Forbidden for url: https://www.msc.usff.navy.mil/Organization/Employment/"
+    },
+    {
+      "company": "Neale Marine Transportation",
+      "portal_key": "nealemarine.com",
+      "ats": "Static",
+      "url": "https://www.nealemarine.com/employment.html",
+      "error": "HTTPSConnectionPool(host='www.nealemarine.com', port=443): Max retries exceeded with url: /employment.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.nealemarine.com', port=443) at 0x7f"
     },
     {
       "company": "Next Generation Logistics, LLC",
@@ -371,6 +455,13 @@
       "ats": "Static",
       "url": "https://www.peeplesind.com/careers/",
       "error": "403 Client Error: Forbidden for url: https://www.peeplesind.com/careers/"
+    },
+    {
+      "company": "Penobscot Bay Tractor Tug",
+      "portal_key": "fourniertugs.com",
+      "ats": "Static",
+      "url": "http://www.fourniertugs.com/",
+      "error": "472 Client Error:  for url: http://www.fourniertugs.com/"
     },
     {
       "company": "Phoenix Processor Limited Partnership",
@@ -489,7 +580,7 @@
       "portal_key": "smithislandcruises.com",
       "ats": "Static",
       "url": "https://smithislandcruises.com/",
-      "error": "403 Client Error: Forbidden for url: https://smithislandcruises.com/"
+      "error": "HTTPSConnectionPool(host='smithislandcruises.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='smithislandcruises.com', port=443): Failed to establ"
     },
     {
       "company": "Smith Marine Towing",
@@ -527,6 +618,20 @@
       "error": "429 Client Error: Too Many Requests for url: https://deepwater.wd1.myworkdayjobs.com/wday/cxs/deepwater/GlobalExternalCareerSite/jobs"
     },
     {
+      "company": "Trevcon Construction",
+      "portal_key": "trevconconstruction.com",
+      "ats": "Static",
+      "url": "https://trevconconstruction.com/",
+      "error": "HTTPSConnectionPool(host='trevconconstruction.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='trevconconstruction.com', port=443) at 0x7f35fd799"
+    },
+    {
+      "company": "Trilogy Excursions",
+      "portal_key": "secure4.saashr.com",
+      "ats": "Static",
+      "url": "https://secure4.saashr.com/ta/6153863.careers?CareersSearch&lang=en-US",
+      "error": "403 Client Error: Forbidden for url: https://secure4.saashr.com/ta/6153863.careers?CareersSearch&lang=en-US"
+    },
+    {
       "company": "Uncle Sam Boat Tours",
       "portal_key": "docs.google.com",
       "ats": "Static",
@@ -534,11 +639,25 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
+      "company": "Vitus Energy",
+      "portal_key": "secure10.saashr.com",
+      "ats": "Static",
+      "url": "https://secure10.saashr.com/ta/6173661.careers?CareersSearch=&amp;ein=&amp;lang=en-US&lang=en-US",
+      "error": "403 Client Error: Forbidden for url: https://secure10.saashr.com/ta/6173661.careers?CareersSearch=&amp;ein=&amp;lang=en-US&lang=en-US"
+    },
+    {
       "company": "Western Rivers Boat Management",
       "portal_key": "westernriversboat.com",
       "ats": "Static",
       "url": "https://westernriversboat.com/employment/",
       "error": "403 Client Error: Forbidden for url: https://westernriversboat.com/employment/"
+    },
+    {
+      "company": "Western Towboat Company",
+      "portal_key": "westerntowboat.com",
+      "ats": "Static",
+      "url": "https://www.westerntowboat.com/employment.html",
+      "error": "HTTPSConnectionPool(host='www.westerntowboat.com', port=443): Max retries exceeded with url: /employment.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westerntowboat.com', port=443) a"
     },
     {
       "company": "Crowley",
@@ -611,7 +730,7 @@
       "error": "Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.governmentjobs.com/careers/pensacola\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "total_active_jobs": 2409,
-  "new_jobs_tagged": 44,
-  "retagged_jobs": 44
+  "total_active_jobs": 2068,
+  "new_jobs_tagged": 36,
+  "retagged_jobs": 36
 }
