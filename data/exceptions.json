@@ -1,20 +1,6 @@
 {
-  "updated_at": "2026-12-26T16:46:54.553039+00:00",
+  "updated_at": "2026-12-27T17:16:32.836189+00:00",
   "collector_errors": [
-    {
-      "company": "Fairwater",
-      "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
-      "ats": "Workday",
-      "url": "https://fairwater.wd503.myworkdayjobs.com/Fairwater",
-      "error": "429 Client Error: Too Many Requests for url: https://fairwater.wd503.myworkdayjobs.com/wday/cxs/fairwater/Fairwater/jobs"
-    },
-    {
-      "company": "Oregon State University",
-      "portal_key": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site",
-      "ats": "Workday",
-      "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site",
-      "error": "429 Client Error: Too Many Requests for url: https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/oregonstate/OSU_Careers_Site/jobs"
-    },
     {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
@@ -28,6 +14,13 @@
       "ats": "Static",
       "url": "https://www.apmterminals.com/",
       "error": "HTTPSConnectionPool(host='www.apmterminals.com', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "company": "Breaux's Bay Craft",
+      "portal_key": "breauxsbaycraft.com",
+      "ats": "Static",
+      "url": "https://www.breauxsbaycraft.com/",
+      "error": "500 Server Error: Internal Server Error for url: https://www.breauxsbaycraft.com/"
     },
     {
       "company": "Charleston Harbor Tours",
@@ -114,6 +107,13 @@
       "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
     },
     {
+      "company": "LeBeouf Bros. Towing",
+      "portal_key": "lebeouftowing.com",
+      "ats": "Static",
+      "url": "https://www.lebeouftowing.com/dry-dock-application/",
+      "error": "403 Client Error: Forbidden for url: https://www.lebeouftowing.com/dry-dock-application/"
+    },
+    {
       "company": "Logistec USA",
       "portal_key": "careers.logistec.com",
       "ats": "Static",
@@ -133,13 +133,6 @@
       "ats": "Static",
       "url": "https://www.louisianainternational.com/?page_id=76",
       "error": "404 Client Error: Not Found for url: https://www.louisianainternational.com/?page_id=76"
-    },
-    {
-      "company": "Lydia Ann Channel Fleet",
-      "portal_key": "lacfleet.com",
-      "ats": "Static",
-      "url": "https://www.lacfleet.com/",
-      "error": "HTTPSConnectionPool(host='www.lacfleet.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.lacfleet.com', port=443) at 0x7f67d7c0a910>, 'Connect"
     },
     {
       "company": "Mercy Ships",
@@ -268,18 +261,18 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
-      "company": "US Ocean LLC",
-      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
-      "ats": "Workday",
-      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
-      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
-    },
-    {
       "company": "Vitus Energy",
       "portal_key": "secure10.saashr.com",
       "ats": "Static",
       "url": "https://secure10.saashr.com/ta/6173661.careers?CareersSearch=&amp;ein=&amp;lang=en-US&lang=en-US",
       "error": "403 Client Error: Forbidden for url: https://secure10.saashr.com/ta/6173661.careers?CareersSearch=&amp;ein=&amp;lang=en-US&lang=en-US"
+    },
+    {
+      "company": "Western Rivers Boat Management",
+      "portal_key": "westernriversboat.com",
+      "ats": "Static",
+      "url": "https://westernriversboat.com/employment/",
+      "error": "403 Client Error: Forbidden for url: https://westernriversboat.com/employment/"
     },
     {
       "company": "Western Towboat Company",
@@ -324,7 +317,7 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan"
     }
   ],
-  "total_active_jobs": 2215,
-  "new_jobs_tagged": 340,
-  "retagged_jobs": 340
+  "total_active_jobs": 2368,
+  "new_jobs_tagged": 204,
+  "retagged_jobs": 204
 }
