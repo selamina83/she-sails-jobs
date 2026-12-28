@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T17:16:32.836189+00:00",
+  "updated_at": "2026-12-28T21:22:13.691313+00:00",
   "collector_errors": [
+    {
+      "company": "Fairwater",
+      "portal_key": "fairwater.wd503.myworkdayjobs.com/fairwater",
+      "ats": "Workday",
+      "url": "https://fairwater.wd503.myworkdayjobs.com/Fairwater",
+      "error": "429 Client Error: Too Many Requests for url: https://fairwater.wd503.myworkdayjobs.com/wday/cxs/fairwater/Fairwater/jobs"
+    },
     {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
@@ -16,11 +23,11 @@
       "error": "HTTPSConnectionPool(host='www.apmterminals.com', port=443): Read timed out. (read timeout=20)"
     },
     {
-      "company": "Breaux's Bay Craft",
-      "portal_key": "breauxsbaycraft.com",
-      "ats": "Static",
-      "url": "https://www.breauxsbaycraft.com/",
-      "error": "500 Server Error: Internal Server Error for url: https://www.breauxsbaycraft.com/"
+      "company": "Canal Barge Company",
+      "portal_key": "canalbarge.wd5.myworkdayjobs.com/cbc",
+      "ats": "Workday",
+      "url": "https://canalbarge.wd5.myworkdayjobs.com/CBC",
+      "error": "429 Client Error: Too Many Requests for url: https://canalbarge.wd5.myworkdayjobs.com/wday/cxs/canalbarge/CBC/jobs"
     },
     {
       "company": "Charleston Harbor Tours",
@@ -107,13 +114,6 @@
       "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
     },
     {
-      "company": "LeBeouf Bros. Towing",
-      "portal_key": "lebeouftowing.com",
-      "ats": "Static",
-      "url": "https://www.lebeouftowing.com/dry-dock-application/",
-      "error": "403 Client Error: Forbidden for url: https://www.lebeouftowing.com/dry-dock-application/"
-    },
-    {
       "company": "Logistec USA",
       "portal_key": "careers.logistec.com",
       "ats": "Static",
@@ -184,13 +184,6 @@
       "error": "429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs"
     },
     {
-      "company": "Port of Charleston (SCSPA)",
-      "portal_key": "instagram.com",
-      "ats": "Static",
-      "url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fscports%2F&is_from_rle",
-      "error": "429 Client Error: Too Many Requests for url: https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fscports%2F&is_from_rle"
-    },
-    {
       "company": "Port of Houston Authority",
       "portal_key": "porthouston.wd5.myworkdayjobs.com/external_careers",
       "ats": "Workday",
@@ -216,7 +209,7 @@
       "portal_key": "riversalvage.com",
       "ats": "Static",
       "url": "https://www.riversalvage.com/",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "error": "403 Client Error: Forbidden for url: https://www.riversalvage.com/"
     },
     {
       "company": "Salmon Bay Barge Line",
@@ -247,39 +240,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://deepwater.wd1.myworkdayjobs.com/wday/cxs/deepwater/GlobalExternalCareerSite/jobs"
     },
     {
-      "company": "Trilogy Excursions",
-      "portal_key": "secure4.saashr.com",
-      "ats": "Static",
-      "url": "https://secure4.saashr.com/ta/6153863.careers?CareersSearch&lang=en-US",
-      "error": "403 Client Error: Forbidden for url: https://secure4.saashr.com/ta/6153863.careers?CareersSearch&lang=en-US"
-    },
-    {
       "company": "Uncle Sam Boat Tours",
       "portal_key": "docs.google.com",
       "ats": "Static",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form",
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
-    },
-    {
-      "company": "Vitus Energy",
-      "portal_key": "secure10.saashr.com",
-      "ats": "Static",
-      "url": "https://secure10.saashr.com/ta/6173661.careers?CareersSearch=&amp;ein=&amp;lang=en-US&lang=en-US",
-      "error": "403 Client Error: Forbidden for url: https://secure10.saashr.com/ta/6173661.careers?CareersSearch=&amp;ein=&amp;lang=en-US&lang=en-US"
-    },
-    {
-      "company": "Western Rivers Boat Management",
-      "portal_key": "westernriversboat.com",
-      "ats": "Static",
-      "url": "https://westernriversboat.com/employment/",
-      "error": "403 Client Error: Forbidden for url: https://westernriversboat.com/employment/"
-    },
-    {
-      "company": "Western Towboat Company",
-      "portal_key": "westerntowboat.com",
-      "ats": "Static",
-      "url": "https://www.westerntowboat.com/employment.html",
-      "error": "HTTPSConnectionPool(host='www.westerntowboat.com', port=443): Max retries exceeded with url: /employment.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westerntowboat.com', port=443) a"
     },
     {
       "company": "Crowley",
@@ -317,7 +282,7 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan"
     }
   ],
-  "total_active_jobs": 2368,
-  "new_jobs_tagged": 204,
-  "retagged_jobs": 204
+  "total_active_jobs": 2393,
+  "new_jobs_tagged": 74,
+  "retagged_jobs": 74
 }
