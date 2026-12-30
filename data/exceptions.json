@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-29T18:30:29.149517+00:00",
+  "updated_at": "2026-12-30T23:01:36.979312+00:00",
   "collector_errors": [
-    {
-      "company": "Oregon State University",
-      "portal_key": "oregonstate.wd501.myworkdayjobs.com/osu_careers_site",
-      "ats": "Workday",
-      "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site",
-      "error": "429 Client Error: Too Many Requests for url: https://oregonstate.wd501.myworkdayjobs.com/wday/cxs/oregonstate/OSU_Careers_Site/jobs"
-    },
     {
       "company": "Seafarers International Union (SIU)",
       "portal_key": "seafarers.org",
       "ats": "Static",
       "url": "https://www.seafarers.org/training-and-careers/jobs/overview/?__cf_chl_rt_tk=ClZaZIFRfUNS-GdhgK6G2dRmBZAoVvbSwnTn-ZjHllmmdY0CDu4YHm4wsYtosdpKO02ftJv37FRamXKVJ7lK4ZFlQCzPBZDZJN0JYHVHd6EZlmyy8QlNv3xv9MsMuE9gO5IIMdqKKw7gs_I0yYUWrhBnFBYyX57ZpaAE",
       "error": "403 Client Error: Forbidden for url: https://www.seafarers.org/training-and-careers/jobs/overview/?__cf_chl_rt_tk=ClZaZIFRfUNS-GdhgK6G2dRmBZAoVvbSwnTn-ZjHllmmdY0CDu4YHm4wsYtosdpKO02ftJv37FRamXKVJ7lK4Z"
+    },
+    {
+      "company": "American Patriot Holdings",
+      "portal_key": "americanpatriotholdings.com",
+      "ats": "Static",
+      "url": "https://www.americanpatriotholdings.com/",
+      "error": "429 Client Error: Too Many Requests for url: https://www.americanpatriotholdings.com/"
     },
     {
       "company": "APM Terminals",
@@ -51,25 +51,11 @@
       "error": "429 Client Error: Too Many Requests for url: https://cgb.wd5.myworkdayjobs.com/wday/cxs/cgb/introduceYourself/jobs"
     },
     {
-      "company": "Dean Marine & Excavating",
-      "portal_key": "deanmarine.net",
-      "ats": "Static",
-      "url": "https://deanmarine.net/employment/",
-      "error": "HTTPSConnectionPool(host='deanmarine.net', port=443): Max retries exceeded with url: /employment/ (Caused by NewConnectionError(\"HTTPSConnection(host='deanmarine.net', port=443): Failed to establish a"
-    },
-    {
       "company": "Detroit/Wayne County Port Authority",
       "portal_key": "portdetroit.com",
       "ats": "Static",
       "url": "https://portdetroit.com/?page_id=61",
       "error": "404 Client Error: Not Found for url: https://portdetroit.com/?page_id=61"
-    },
-    {
-      "company": "Diamond Jack's River Tours",
-      "portal_key": "diamondjack.com",
-      "ats": "Static",
-      "url": "https://diamondjack.com/jobs.php",
-      "error": "502 Server Error: Bad Gateway for url: https://diamondjack.com/jobs.php"
     },
     {
       "company": "Durocher Marine (Kokosing)",
@@ -121,6 +107,13 @@
       "error": "403 Client Error: Forbidden for url: https://ats.rippling.com/harbor-breeze-corp/jobs"
     },
     {
+      "company": "Helena Marine Service",
+      "portal_key": "hms-hbt.weebly.com",
+      "ats": "Static",
+      "url": "https://hms-hbt.weebly.com/",
+      "error": "429 Client Error: Too Many Requests for url: https://hms-hbt.weebly.com/"
+    },
+    {
       "company": "Logistec USA",
       "portal_key": "careers.logistec.com",
       "ats": "Static",
@@ -156,6 +149,13 @@
       "error": "403 Client Error: Forbidden for url: https://www.msc.usff.navy.mil/Organization/Employment/"
     },
     {
+      "company": "New York Waterway",
+      "portal_key": "nywaterway.com",
+      "ats": "Static",
+      "url": "https://www.nywaterway.com/Employment.aspx",
+      "error": "522 Server Error: <none> for url: https://www.nywaterway.com/Employment.aspx"
+    },
+    {
       "company": "Next Generation Logistics, LLC",
       "portal_key": "bamboohr.com",
       "ats": "BambooHR",
@@ -167,7 +167,7 @@
       "portal_key": "noblecorp.wd1.myworkdayjobs.com/noblecorp/jobs",
       "ats": "Workday",
       "url": "https://noblecorp.wd1.myworkdayjobs.com/noblecorp/jobs",
-      "error": "404 Client Error: Not Found for url: https://noblecorp.wd1.myworkdayjobs.com/wday/cxs/noblecorp/jobs/jobs"
+      "error": "429 Client Error: Too Many Requests for url: https://noblecorp.wd1.myworkdayjobs.com/wday/cxs/noblecorp/jobs/jobs"
     },
     {
       "company": "Peeples Industries",
@@ -209,14 +209,7 @@
       "portal_key": "allianceground.wd1.myworkdayjobs.com/en-us/agi_careers",
       "ats": "Workday",
       "url": "https://allianceground.wd1.myworkdayjobs.com/en-US/AGI_Careers/?locations=952e72fd3c1110021df4c1cfd6cb0000",
-      "error": "429 Client Error: Too Many Requests for url: https://allianceground.wd1.myworkdayjobs.com/wday/cxs/allianceground//jobs"
-    },
-    {
-      "company": "River City Towing Services",
-      "portal_key": "rctbarges.com",
-      "ats": "Static",
-      "url": "https://www.rctbarges.com/",
-      "error": "503 Server Error: Service Unavailable for url: https://www.rctbarges.com/"
+      "error": "405 Client Error: Method Not Allowed for url: https://allianceground.wd1.myworkdayjobs.com/wday/cxs/allianceground//jobs"
     },
     {
       "company": "River Salvage Company",
@@ -240,25 +233,11 @@
       "error": "HTTPSConnectionPool(host='www.settooncapital.com', port=443): Max retries exceeded with url: /portfolio/settoon-towing (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.settooncapital.com', po"
     },
     {
-      "company": "Silver Ships Inc.",
-      "portal_key": "silverships.com",
-      "ats": "Static",
-      "url": "https://www.silverships.com/careers/",
-      "error": "403 Client Error: Forbidden for url: https://www.silverships.com/careers/"
-    },
-    {
       "company": "Smith Island Cruises",
       "portal_key": "smithislandcruises.com",
       "ats": "Static",
       "url": "https://smithislandcruises.com/",
       "error": "403 Client Error: Forbidden for url: https://smithislandcruises.com/"
-    },
-    {
-      "company": "Transocean",
-      "portal_key": "deepwater.wd1.myworkdayjobs.com/globalexternalcareersite",
-      "ats": "Workday",
-      "url": "https://deepwater.wd1.myworkdayjobs.com/GlobalExternalCareerSite?CF_LRV_Job_Category_from_Job_Req_Extended=63829baa400910d8060bd3c6a57737b3",
-      "error": "429 Client Error: Too Many Requests for url: https://deepwater.wd1.myworkdayjobs.com/wday/cxs/deepwater/GlobalExternalCareerSite/jobs"
     },
     {
       "company": "Uncle Sam Boat Tours",
@@ -268,11 +247,11 @@
       "error": "403 Client Error: Forbidden for url: https://docs.google.com/forms/d/e/1FAIpQLSdDDAwfMizz7SZ4BUqT5SeX8Auj_eZkgIadfRVcYgK0CaPJYA/viewform?usp=send_form"
     },
     {
-      "company": "US Ocean LLC",
-      "portal_key": "usocean.wd501.myworkdayjobs.com/usocean",
-      "ats": "Workday",
-      "url": "https://usocean.wd501.myworkdayjobs.com/USOcean",
-      "error": "429 Client Error: Too Many Requests for url: https://usocean.wd501.myworkdayjobs.com/wday/cxs/usocean/USOcean/jobs"
+      "company": "Western Towboat Company",
+      "portal_key": "westerntowboat.com",
+      "ats": "Static",
+      "url": "https://www.westerntowboat.com/employment.html",
+      "error": "HTTPSConnectionPool(host='www.westerntowboat.com', port=443): Max retries exceeded with url: /employment.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.westerntowboat.com', port=443) a"
     },
     {
       "company": "Crowley",
@@ -310,7 +289,7 @@
       "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-posillicoinc.icims.com/jobs/intro?in_iframe=1&hashed=-625949304&in_iframe=1&mobile=false&width=1024&height=705&bga=true&needsRedirect=false&jan"
     }
   ],
-  "total_active_jobs": 2370,
-  "new_jobs_tagged": 61,
-  "retagged_jobs": 61
+  "total_active_jobs": 2392,
+  "new_jobs_tagged": 106,
+  "retagged_jobs": 106
 }
